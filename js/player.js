@@ -1,4 +1,4 @@
-// The pet the player picked, and the body that drives it. In Versus there are two of these.
+// The pet the player picked, and the body that drives it. In Versus there are two or more of these.
 const BASE = { dmg: 1, rate: 1, hp: 1, speed: 1, boom: 1, xp: 1, magnet: 1, assist: 0, assistrate: 0, armor: 0, proj: 0, pierce: 0, bounce: 0, crit: .05, critd: 0, burn: 0, chain: 0, freeze: 0, leech: 0, jumps: 0, thorns: 0, shield: 0, luck: 0, revive: 0, homing: 0, orbit: 0, nova: 0, dodge: 0, regen: 0, dashcd: 0, dashdmg: 0, dashlen: 0, cdr: 0, specdmg: 0, chestheal: 0, rage: 0, sugar: 0, duck: 0, execute: 0 };
 class Pet {
   constructor(id, far) { this.id = id; this.remote = !!far; /* an online partner's pet: drawn here, but its hits are counted on their page */ this.d = G.data.pets[id]; this.calc(); this.hp = this.max; this.down = false; this.cd = 0; this.spec = 0; this.x = this.y = 0; this.anim = 'idle'; this.at = 0; this.face = 1; this.ang = 0; this.flash = 0; this.kick = 0; }
@@ -17,15 +17,16 @@ class Pet {
 const NO_IN = { mx: 0, my: 0, fire: false, jumpHeld: false, aim: null, get press() { return {}; }, hit() { return false; } };
 const STAND = 86, CROUCH = 52; // body height, standing and crouched
 class Player {
-  constructor(x, y, input = In, pet = null) { this.in = input; this.own = pet; this.rival = null; this.stun = 0; this.active = true; this.x = x; this.y = y; this.w = 46; this.h = STAND; this.vx = this.vy = 0; this.face = 1; this.inv = 1; this.coy = 0; this.jumps = 0; this.dashT = 0; this.dashCd = 0; this.hist = []; this.charge = 0; this.shell = 0; this.bubble = 0; this.bubT = 0; this.safe = { x, y }; this.swapCd = 0; this.sq = 0; this.orb = 0; this.blade = 0; for (let i = 0; i < 160; i++) this.hist.push({ x: x - (160 - i) * 1.6, y, f: 1, g: true }); }
+  constructor(x, y, input = In, pet = null) { this.in = input; this.own = pet; this.duel = false; this.stun = 0; this.active = true; this.x = x; this.y = y; this.w = 46; this.h = STAND; this.vx = this.vy = 0; this.face = 1; this.inv = 1; this.coy = 0; this.jumps = 0; this.dashT = 0; this.dashCd = 0; this.hist = []; this.charge = 0; this.shell = 0; this.bubble = 0; this.bubT = 0; this.safe = { x, y }; this.swapCd = 0; this.sq = 0; this.orb = 0; this.blade = 0; for (let i = 0; i < 160; i++) this.hist.push({ x: x - (160 - i) * 1.6, y, f: 1, g: true }); }
   get pet() { return this.own || Game.party[Game.lead]; }
-  get foes() { return this.rival ? [this.rival] : Game.foes; } // who this one can hit
+  get foes() { return this.duel ? Game.fighters.filter(f => f !== this) : Game.foes; } // who this one can hit
+  get rival() { if (!this.duel) return null; let r = null, m = 1e9; for (const f of Game.fighters) if (f !== this) { const d = Math.hypot(f.x - this.x, f.y - this.y) + (f.dead ? 1e6 : 0); if (!r || d < m) { m = d; r = f; } } return r; } // in Versus, the closest one still up
   get dead() { return this.pet.down; } get id() { return this.pet.id; }
-  hostile(b) { return this.rival ? b.pet?.owner !== this : b.team; }
+  hostile(b) { return this.duel ? b.pet?.owner !== this : b.team; }
   get cx() { return this.x; } get cy() { return this.y - this.h * .5; }
   get safeState() { return this.dashT > 0 || this.charge > 0 || this.shell > 0; }
   update(dt) {
-    const p = this.pet, s = p.s, W = Game.w, In = this.stun > 0 || (this.rival && Game.vs.wait) || (Game.overlay && !this.remote) ? NO_IN : this.in; this.stun -= dt; this.inv -= dt; if (Game.overlay && !this.rival && !this.remote) this.inv = Math.max(this.inv, .6); this.dashCd -= dt; this.swapCd -= dt; p.flash -= dt; p.kick = Math.max(0, p.kick - dt * 8); this.sq *= 1 - 9 * dt; p.at += dt;
+    const p = this.pet, s = p.s, W = Game.w, In = this.stun > 0 || (this.duel && Game.vs.wait) || (Game.overlay && !this.remote) ? NO_IN : this.in; this.stun -= dt; this.inv -= dt; if (Game.overlay && !this.duel && !this.remote) this.inv = Math.max(this.inv, .6); this.dashCd -= dt; this.swapCd -= dt; p.flash -= dt; p.kick = Math.max(0, p.kick - dt * 8); this.sq *= 1 - 9 * dt; p.at += dt;
     for (const q of [p]) { if (Game.rule !== 'spec') q.spec = Math.max(0, q.spec - dt); if (!q.down && q.s.regen) q.hp = Math.min(q.max, q.hp + q.s.regen * dt); }
     if (s.shield) { if (this.bubble < s.shield) { this.bubT += dt; if (this.bubT > 14) { this.bubT = 0; this.bubble++; } } } else this.bubble = 0;
     if (Math.abs(In.mx) > .1 && !this.charge && this.dashT <= 0) this.face = sign(In.mx);
@@ -62,7 +63,7 @@ class Player {
   }
   d2(v) { return v; }
   ram(r, dmg, k) { for (const e of this.foes) { if (e.dead || !e.active) continue; if (Math.abs(e.x - this.x) < e.w / 2 + r * .7 && Math.abs(e.cy - this.cy) < e.h / 2 + 50) { if (k === 'shell') { if ((e.shT || 0) > G.time) continue; e.shT = G.time + .3; } else { if (this.hitSet?.has(e)) continue; this.hitSet?.add(e); } e.take(dmg * this.pet.power(), { kx: this.face * 520, ky: -260, pet: this.pet, melee: true, hx: this.x }); Snd.play('melee'); Game.stop(.045); } } for (const q of Game.shots) if (q.team && q.kind === 'ball' && !q.gone && Math.hypot(q.x - this.x, q.y - this.cy) < r + q.r) Game.hitBall(q); const W = Game.w, tx = this.x + this.face * 44; for (const oy of [-20, -60]) W.hitTile(tx, this.y + oy, 30); }
-  reflect(r, k) { for (const b of Game.shots) if (this.hostile(b) && Math.hypot(b.x - this.x, b.y - this.cy) < r) { b.team = 0; b.hit = null; b.vx *= -1.2; b.vy *= -1.2; b.dmg *= this.rival ? 1 : 2 * k; b.pet = this.pet; b.c = '#8ff0c0'; b.life = 1; FX.spark(b.x, b.y, 4, '#8ff0c0'); } }
+  reflect(r, k) { for (const b of Game.shots) if (this.hostile(b) && Math.hypot(b.x - this.x, b.y - this.cy) < r) { b.team = 0; b.hit = null; b.vx *= -1.2; b.vy *= -1.2; b.dmg *= this.duel ? 1 : 2 * k; b.pet = this.pet; b.c = '#8ff0c0'; b.life = 1; FX.spark(b.x, b.y, 4, '#8ff0c0'); } }
   shoot(p, x, y, ang, mul) {
     const g = p.d.gun, s = p.s, n = g.n + s.proj, air = s.f_airdmg && !this.ground ? 1 + s.f_airdmg : 1, spread = g.n > 1 ? g.spread * (1 + s.proj * .06) : g.spread + s.proj * .07; const ox = x + Math.cos(ang) * 54, oy = y + Math.sin(ang) * 54;
     for (let i = 0; i < n; i++) { const k = n > 1 ? (i / (n - 1) - .5) * 2 : 0; let a = ang + (n > 1 ? k * spread * .5 : 0) + rnd(-.5, .5) * g.spread * .6; const v = g.speed * (g.n > 1 ? rnd(.85, 1.1) : 1); const o = { x: ox, y: oy, dmg: g.dmg * mul * air * p.power(), team: 0, r: g.size, life: g.life, pierce: s.pierce, bounce: s.bounce, pet: p, c: g.color, crit: s.crit, homing: s.homing, follow: mul < 1 };
@@ -76,9 +77,9 @@ class Player {
     const s = p.s, id = p.d.special.id; p.spec = p.d.special.cd / (1 + s.cdr); Game.flashCol = p.d.color; Game.flashT = .18; Game.shake(6); const m = p.power() * (1 + s.specdmg);
     if (id === 'charge') { this.charge = .75; this.hitSet = new Set(); this.inv = 1; Snd.play('dog_bark'); if (s.f_partyheal) p.hp = Math.min(p.max, p.hp + p.max * .12); }
     if (id === 'blades') { Snd.play('cat_hiss'); const n = s.f_moreblades ? 18 : 9; for (let i = 0; i < n; i++) { const a = i / n * 6.283; Game.shots.push({ x: this.x, y: this.cy, vx: Math.cos(a) * 760, vy: Math.sin(a) * 760, dmg: 30 * m, team: 0, r: 9, life: 1.3, pierce: 3, bounce: 1, pet: p, c: '#e8f4ff', homing: 3, kind: 'blade', crit: s.crit }); } }
-    if (id === 'screech') { Snd.play('screech'); this.inv = Math.max(this.inv, .5); for (let i = 0; i < 4; i++) setTimeout(() => FX.rings.push({ x: this.x, y: this.cy, r: 520, t: 0, life: .55, c: '#ff8a5c' }), i * 70); for (const e of this.foes) if (!e.dead && e.active && Math.hypot(e.x - this.x, e.cy - this.cy) < 520) { const safe = this.rival && (e.inv > 0 || e.safeState); e.take(52 * m, { kx: sign(e.x - this.x) * 420, ky: -200, pet: p }); if (!safe) e.stun = Math.max(e.stun || 0, this.rival ? .7 : e.boss ? .5 : 2.2); } for (const b of Game.shots) if (this.hostile(b) && Math.hypot(b.x - this.x, b.y - this.cy) < 520) { if (s.f_screamreflect) { b.team = 0; b.vx *= -1; b.vy *= -1; b.dmg *= 3; b.pet = p; b.c = '#ff8a5c'; } else b.life = 0; } }
+    if (id === 'screech') { Snd.play('screech'); this.inv = Math.max(this.inv, .5); for (let i = 0; i < 4; i++) setTimeout(() => FX.rings.push({ x: this.x, y: this.cy, r: 520, t: 0, life: .55, c: '#ff8a5c' }), i * 70); for (const e of this.foes) if (!e.dead && e.active && Math.hypot(e.x - this.x, e.cy - this.cy) < 520) { const safe = this.duel && (e.inv > 0 || e.safeState); e.take(52 * m, { kx: sign(e.x - this.x) * 420, ky: -200, pet: p }); if (!safe) e.stun = Math.max(e.stun || 0, this.duel ? .7 : e.boss ? .5 : 2.2); } for (const b of Game.shots) if (this.hostile(b) && Math.hypot(b.x - this.x, b.y - this.cy) < 520) { if (s.f_screamreflect) { b.team = 0; b.vx *= -1; b.vy *= -1; b.dmg *= 3; b.pet = p; b.c = '#ff8a5c'; } else b.life = 0; } }
     if (id === 'cluster') { Snd.play('hamster_squeak'); const n = 8 + (s.f_morecluster || 0); for (let i = 0; i < n; i++) Game.shots.push({ x: this.x, y: this.cy, vx: this.face * rnd(60, 760) - (i % 4 === 0 ? this.face * 300 : 0), vy: rnd(-900, -420), dmg: 36 * m, team: 0, r: 11, life: 1.6, grav: 1500, boom: 120 * s.boom, kind: 'grenade', pet: p, c: '#ffb14a', crit: s.crit }); }
-    if (id === 'shell') { this.h = STAND; this.shell = this.rival ? 1.8 : 3.2; Snd.play('shell_block'); }
+    if (id === 'shell') { this.h = STAND; this.shell = this.duel ? 1.8 : 3.2; Snd.play('shell_block'); }
   }
   // Versus: hits come from the other pet. No long safe time after a hit, or fast guns would do nothing.
   take(d, o = {}) {
@@ -90,7 +91,7 @@ class Player {
     if (p.hp <= 0) Game.vsKO(this);
   }
   hurt(d, sx, env) {
-    if (this.rival || this.remote || this.dead) return;
+    if (this.duel || this.remote || this.dead) return;
     const p = this.pet; if (Game.over || !p) return; if (this.inv > 0 && !env) return; if (!env && this.safeState) return; const s = p.s;
     if (!env && s.dodge && Math.random() < s.dodge) { FX.num(this.x, this.y - 100, 'dodge', false, '#9fe8ff'); this.inv = .35; return; }
     if (this.bubble > 0 && !env) { this.bubble--; this.bubT = 0; this.inv = .8; FX.rings.push({ x: this.x, y: this.cy, r: 110, t: 0, life: .35, c: '#8fd8ff' }); Snd.play('shell_block'); return; }
@@ -102,6 +103,6 @@ class Player {
     if (Game.lives > 0) { Game.lives--; p.hp = p.max * .7; this.inv = 2.5; this.shell = this.charge = this.dashT = 0; FX.gore(this.x, this.cy, 1, 20, 1); FX.boom(this.x, this.cy, 150, p.d.color); Snd.play('pet_down'); Snd.play('revive'); FX.num(this.x, this.y - 120, 'BACK UP', true); Game.shake(14); Game.slow = .4; for (const b of Game.shots) if (b.team && Math.hypot(b.x - this.x, b.y - this.cy) < 320) b.life = 0; UI.party(); return; }
     if (Game.reviveLeft > 0) { Game.reviveLeft--; p.hp = p.max * .6; this.inv = 2.5; FX.boom(this.x, this.cy, 160, '#ffd23d'); Snd.play('revive'); FX.num(this.x, this.y - 120, 'NOT TODAY', true); return; }
     p.hp = 0; p.down = true; p.set('die'); this.shell = this.charge = this.dashT = 0; FX.gore(this.x, this.cy, 1, 34, 1); FX.gore(this.x, this.cy, -1, 34, 1); Snd.play('gore'); Snd.play('pet_down'); Game.ghosts.push({ id: p.id, x: this.x, y: this.y, t: 0, f: this.face }); if (p.s.f_deathboom) Game.explode(this.x, this.cy, 320, 260 * p.power(), p); Game.shake(16); Game.slow = .5;
-Game.bark(p.id, 'death'); if (Game.mate && !Game.mate.dead) { this.reviveT = 10; UI.toast('Down. Back up in 10 seconds if your partner holds on.'); } else Game.lose();
+Game.bark(p.id, 'death'); if (Game.pals.length) { this.reviveT = 10; UI.toast('Down. Back up in 10 seconds if someone holds on.'); } else Game.lose();
   }
 }

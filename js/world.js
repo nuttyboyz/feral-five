@@ -41,7 +41,7 @@ class World {
   versus() {
     const g = 17, M = 9, N = 24, x = M; this.flat(M, g - 4); this.flat(N, g); this.flat(M, g - 4); this.g = g; this.ring = { x0: M * T, x1: (M + N) * T, y: g * T };
     const P = this.n === 1 ? [[2, 3, 5], [17, 3, 5], [8, 5, 8]] : [[9, 3, 6], [2, 5, 5], [17, 5, 5]]; for (const [a, h, w] of P) this.plat(x + a, g - h, w);
-    this.start = { x: (M + 5) * T, y: g * T }; this.start2 = { x: (M + N - 5) * T, y: g * T }; this.boss = null;
+    this.start = { x: (M + 5) * T, y: g * T }; this.start2 = { x: (M + N - 5) * T, y: g * T }; this.spots = n => n < 3 ? [this.start, this.start2] : Array.from({ length: n }, (_, i) => ({ x: (M + 2.5 + i * (N - 5) / (n - 1)) * T, y: g * T })); this.boss = null;
   }
   tutorial() { this.signs = [{ x: 9 * T, k: 'move' }]; let x = this.flat(8, 15); this.signs.push({ x: (x + 1) * T, k: 'jump' }); x = this.flat(12, 16); this.signs.push({ x: (x + 1) * T, k: 'fire' }); this.foe(x + 9, this.g, 'vacbot'); this.signs.push({ x: (x + 6) * T, k: 'crouch' }); x = this.pit(3); x = this.flat(10, 16); this.signs.push({ x: (x - 5) * T, k: 'dash' }); this.foe(x + 7, this.g, 'toaster'); this.signs.push({ x: (x + 7) * T, k: 'special' }); }
   segs() { const n = this.n; return [['hills', 3], ['gap', n > 1 ? 3 : 1], ['stack', 3], ['spikes', n > 2 ? 2 : 0], ['floaters', n > 4 ? 2.4 : .3], ['nest', 2.4], ['pipe', 2]]; }

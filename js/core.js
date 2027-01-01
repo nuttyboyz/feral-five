@@ -28,7 +28,7 @@ const SAVE_KEY = 'bite-the-hand-save';
 const Save = {
   d: null,
   fresh() {
-    return { v: 1, savedAt: 0, pets: Object.fromEntries(PETS.map(p => [p, { lvl: 1, xp: 0, pts: 0, skills: {} }])), seen: {}, rescued: {}, stats: { runs: 0, kills: 0, freed: 0, wins: 0 }, best: { score: 0, stage: 0, arcade: 0 }, daily: {}, vs: { w: 0, l: 0 }, run: null, runDaily: null,
+    return { v: 1, savedAt: 0, pets: Object.fromEntries(PETS.map(p => [p, { lvl: 1, xp: 0, pts: 0, skills: {} }])), seen: {}, rescued: {}, stats: { runs: 0, kills: 0, freed: 0, wins: 0 }, best: { score: 0, stage: 0, arcade: 0 }, daily: {}, vs: { w: 0, l: 0 }, run: null, runDaily: null, net: null,
       settings: { gore: G.data.config?.defaultGore || 'full', clean: false, music: .6, sfx: .9, shake: true, wide: false, difficulty: 'easy' } };
   },
   load() {

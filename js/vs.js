@@ -1,4 +1,4 @@
-// Versus: one pet against another. First to two rounds wins. Levels, skills and power-ups are left out so every match is even.
+// Versus: one pet against another, and online up to five, each for themselves. First to two rounds wins. Levels, skills and power-ups are left out so every match is even.
 const VS_TUNE = { dog: { hp: 540, dmg: .8 }, cat: { hp: 450, dmg: .78 }, parrot: { hp: 500, dmg: 1.25 }, hamster: { hp: 500, dmg: 1.12 }, turtle: { hp: 445, dmg: .58 } }; // health, and damage against the story value
 const VS_STAGES = [{ n: 1, name: 'Maple Court' }, { n: 8, name: 'Swipe Left' }]; // story backdrops, one layout each
 const VS_COL = ['#ffc23d', '#58d2ff'];
@@ -32,23 +32,23 @@ Object.assign(Game, {
     UI.close(); R.stage(); R.camera(0); UI.hud(true); UI.vsHud(); Snd.music('world' + this.w.world); Snd.intensity(1); G.state = 'play';
   },
   vsRound() {
-    const V = this.vs, o = this.vsO, W = this.w; FX.reset(); Object.assign(this, { foes: [], shots: [], drops: [], arcs: [], lasers: [], zaps: [], ghosts: [], freed: [], chests: [], humans: [], arena: null, bossOn: null, bossIntro: false, rule: null, slow: 0, stopT: 0, shakeV: 0, hurtT: 0, flashT: 0, bubble: null, pending: 0, cleared: false, stageT: 0, mate: null });
-    const mine = o.net ? (Net.host ? 0 : 1) : 0, make = (id, i) => { const p = new Pet(id), s = i ? W.start2 : W.start, far = o.net && i !== mine, f = new Player(s.x, s.y, far ? Net.in : o.net || !i ? In : o.cpu ? (this.cpu ||= new CPU(o.cpu)) : In2, p); p.owner = f; f.side = i; f.face = p.face = i ? -1 : 1; f.inv = 0; f.remote = far; f.col = VS_COL[i]; f.tag = o.net ? (far ? 'THEM' : 'YOU') : i ? (o.cpu ? 'CPU' : 'P2') : o.cpu ? 'YOU' : 'P1'; p.x = s.x; p.y = s.y; p.ang = i ? Math.PI : 0; return f; };
-    this.cpu = null; const a = make(o.a, 0), b = make(o.b, 1); a.rival = b; b.rival = a; this.fighters = [a, b]; this.P = this.fighters[mine]; this.party = [this.P.pet]; this.lead = 0; V.round++; V.wait = true; V.ph = 'count'; V.t = 3.2; V.last = 4; V.time = 75;
+    const V = this.vs, o = this.vsO, W = this.w, N = o.net ? o.list : [{ pet: o.a }, { pet: o.b }]; FX.reset(); Object.assign(this, { foes: [], shots: [], drops: [], arcs: [], lasers: [], zaps: [], ghosts: [], freed: [], chests: [], humans: [], arena: null, bossOn: null, bossIntro: false, rule: null, slow: 0, stopT: 0, shakeV: 0, hurtT: 0, flashT: 0, bubble: null, pending: 0, cleared: false, stageT: 0, mates: [] });
+    const spots = W.spots(N.length), mine = o.net ? N.findIndex(q => q.me) : 0, make = (q, i) => { const p = new Pet(q.pet), s = spots[i], left = s.x > (W.ring.x0 + W.ring.x1) / 2, far = o.net && i !== mine, f = new Player(s.x, s.y, far ? Net.input() : o.net || !i ? In : o.cpu ? (this.cpu ||= new CPU(o.cpu)) : In2, p); p.owner = f; f.side = i; f.duel = true; f.pid = q.id; f.peer = q.peer; f.face = p.face = left ? -1 : 1; f.inv = 0; f.remote = far; f.col = q.col || VS_COL[i]; f.tag = o.net ? (far ? p.d.name.toUpperCase() : 'YOU') : i ? (o.cpu ? 'CPU' : 'P2') : o.cpu ? 'YOU' : 'P1'; p.x = s.x; p.y = s.y; p.ang = left ? Math.PI : 0; return f; };
+    this.cpu = null; this.fighters = []; this.fighters = N.map(make); this.P = this.fighters[mine]; this.party = [this.P.pet]; this.lead = 0; V.round = o.net ? o.r : V.round + 1; V.q = o.net ? o.q : V.round; if (o.net) V.score = N.map(q => o.sc[q.id] || 0); V.wait = true; V.ph = 'count'; V.t = 3.2; V.last = 4; V.time = 75;
   },
   stepVs(dt) {
     const V = this.vs; if (this.slow > 0) { this.slow -= dt; dt *= .35; } this.stageT += dt; this.hurtT -= dt; this.flashT -= dt; this.shakeV *= 1 - 7 * dt;
     if (this.cpu) this.cpu.think(this.fighters[1], dt); for (const f of this.fighters) if (!f.dead) f.update(dt); this.stepShots(dt); FX.update(dt); for (const g of this.ghosts) g.t += dt; for (let i = this.arcs.length; i--;) if ((this.arcs[i].t -= dt) <= 0) this.arcs.splice(i, 1);
     V.t -= dt;
-    if (V.ph === 'count') { const n = Math.ceil(V.t - .2); if (n !== V.last) { V.last = n; if (n > 0) { UI.banner(n === 3 ? `Round ${V.round}` : String(n), ''); Snd.play('ui_tap'); } else { UI.banner('Fight!', ''); Snd.play('wave_start'); V.ph = 'fight'; V.wait = false; } } }
-    else if (V.ph === 'fight') { V.time -= dt; if (V.time <= 0 && !(Net.on && !Net.host)) { const [a, b] = this.fighters.map(f => f.pet.hp / f.pet.max); this.vsAward(Math.abs(a - b) < .005 ? -1 : a > b ? 0 : 1, true); } }
-    else if (V.t <= 0) { if (Math.max(...V.score) >= 2) this.vsEnd(); else this.vsRound(); }
+    if (V.ph === 'count') { const n = Math.ceil(V.t - .2); if (n !== V.last) { V.last = n; if (n > 0) { UI.banner(n === 3 ? `Round ${V.q}` : String(n), ''); Snd.play('ui_tap'); } else { UI.banner('Fight!', ''); Snd.play('wave_start'); V.ph = 'fight'; V.wait = false; } } }
+    else if (V.ph === 'fight') { V.time -= dt; if (V.time <= 0 && !this.vsO.net) { const [a, b] = this.fighters.map(f => f.pet.hp / f.pet.max); this.vsAward(Math.abs(a - b) < .005 ? -1 : a > b ? 0 : 1, true); } }
+    else if (V.t <= 0 && !this.vsO.net) { if (Math.max(...V.score) >= 2) this.vsEnd(); else this.vsRound(); }
   },
-  // A pet has run out of health. Online, each side reports its own pet, and the host keeps the score.
+  // A pet has run out of health. Online, each page reports its own pet, and the host keeps the score.
   vsKO(f) {
     if (f.pet.down) return; const p = f.pet; p.hp = 0; p.down = true; f.shell = f.charge = f.dashT = 0; FX.gore(f.x, f.cy, 1, 34, 1); FX.gore(f.x, f.cy, -1, 34, 1); Snd.play('gore'); Snd.play('pet_down'); this.ghosts.push({ id: p.id, x: f.x, y: this.w.floorBelow(f.x, f.y - 10), t: 0, f: f.face }); this.shake(16); this.slow = .6;
-    if (this.vs.ph === 'fight' && !(Net.on && !Net.host)) this.vsAward(1 - f.side);
+    if (this.vs.ph === 'fight' && !this.vsO.net) this.vsAward(1 - f.side); else if (this.vsO.net && f === this.P && this.fighters.filter(q => !q.pet.down).length > 1) UI.toast('You are out. Watch the rest of the round.');
   },
-  vsAward(w, time) { const V = this.vs; if (V.ph !== 'fight') return; V.ph = 'over'; V.t = 2.8; V.won = w; V.timed = !!time; if (w >= 0) V.score[w]++; UI.banner(w < 0 ? 'Draw' : time ? 'Time' : 'Knockout', w < 0 ? 'Nobody takes it' : `${this.fighters[w].pet.d.name} takes round ${V.round}`); Snd.play('wave_clear'); },
-  vsEnd() { const V = this.vs, w = V.score[0] >= 2 ? 0 : 1, me = this.P.side; G.state = 'menu'; Snd.intensity(0); In.split = false; if (this.vsO.cpu || this.vsO.net) { Save.d.vs[w === me ? 'w' : 'l']++; Save.write(); } Snd.music(w === me || (!this.vsO.cpu && !this.vsO.net) ? 'victory' : 'defeat'); UI.vsResult(w); }
+  vsAward(w, time) { const V = this.vs; if (V.ph === 'over' || (V.ph !== 'fight' && !this.vsO.net)) return; V.wait = false; V.ph = 'over'; V.t = 2.8; V.won = w; V.timed = !!time; if (w >= 0) V.score[w]++; UI.banner(w < 0 ? 'Draw' : time ? 'Time' : 'Knockout', w < 0 ? 'Nobody takes it' : `${this.fighters[w].pet.d.name} takes round ${V.q}`); Snd.play('wave_clear'); },
+  vsEnd(won) { const V = this.vs, w = won ?? (V.score[0] >= 2 ? 0 : 1), me = this.P.side; G.state = 'menu'; Snd.intensity(0); In.split = false; if (this.vsO.cpu || this.vsO.net) { Save.d.vs[w === me ? 'w' : 'l']++; Save.write(); } Snd.music(w === me || (!this.vsO.cpu && !this.vsO.net) ? 'victory' : 'defeat'); UI.vsResult(w); }
 });
