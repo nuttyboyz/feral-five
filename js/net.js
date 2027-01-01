@@ -37,7 +37,8 @@ const Net = {
   seek(now) {
     const L = this.hosts().filter(P => this.free(P.R)), mine = P => P.R.g === this.back?.gid ? 2 : P.R.S.some(s => s[1] === this.pid) ? 1 : 0, n = P => P.R.S.filter(s => s[4]).length; L.sort((a, b) => mine(b) - mine(a) || n(b) - n(a) || (a.R.g < b.R.g ? -1 : 1));
     const ok = this.room.settled ? this.room.settled() : now - this.t0 > 2200; if (ok && !this.setT) this.setT = now; if (L[0] && (mine(L[0]) === 2 || !this.back || ok)) { this.enter(L[0].R.g, now); return; }
-    if (ok && now - this.setT > (this.room.settled && this.room.peers().length > 1 ? 3500 : 0)) this.create(now);
+    if (!ok) return; // several people looking at the same moment: the first by name opens the game, the others wait for it
+    const wait = now - this.setT, me = this.me, rivals = Object.values(this.ps).filter(P => this.here(P.peer) && P.f.m === this.mode && !P.f.g), heard = !this.room.settled || this.room.peers().length < 2 || Object.keys(this.ps).length > 0; if (wait > 6000 || (heard ? wait > (this.room.settled && this.room.peers().length > 1 ? 700 : 0) && !rivals.some(P => P.peer < me) && !this.hosts().some(P => this.free(P.R)) : wait > 3500)) this.create(now);
   },
   enter(gid, now) { Object.assign(this, { gid, phase: 'join', joinT: now, R: null, host: false }); },
   create(now) {
@@ -48,7 +49,7 @@ const Net = {
   adopt(now, me) {
     const L = Object.values(this.ps).filter(P => this.here(P.peer) && P.R?.g === this.gid).map(P => ({ id: P.peer, R: P.R })); if (this.host) L.push({ id: me, R: this.R }); L.sort((a, b) => b.R.e - a.R.e || (a.id < b.id ? -1 : 1));
     if (L[0]) { if (L[0].id !== me) { this.host = false; this.R = L[0].R; } }
-    else if (this.R && this.seats.find(s => this.here(s[0]))?.[0] === me) { this.host = true; this.R = JSON.parse(JSON.stringify(this.R)); this.R.e++; this.born = now; this.vt = now + 3000; this.vt0 = now; this.cd = 0; }
+    else if (this.R && this.seats.find(s => s[0] === me || (this.here(s[0]) && this.ps[s[0]].f.g === this.gid))?.[0] === me) { this.host = true; this.R = JSON.parse(JSON.stringify(this.R)); this.R.e++; this.born = now; this.vt = now + 3000; this.vt0 = now; this.cd = 0; }
     else if (!this.R && now - this.joinT > 3000) this.reseek(now);
     if (this.phase === 'join' && this.R) { if (this.seat) { this.phase = 'lobby'; const s = this.seat; if (s[2] !== this.want) { UI.toast(`${G.data.pets[PETS[this.want]].name} is taken. You are ${G.data.pets[PETS[s[2]]].name}.`, PETS[s[2]]); this.want = s[2]; } } else if (now - this.joinT > 6000) { this.avoid[this.gid] = now + 20000; this.room.next?.(); this.reseek(now); } }
   },
@@ -59,8 +60,8 @@ const Net = {
     for (const P of Object.values(this.ps)) if (this.here(P.peer) && P.f.g === this.gid && !R.S.some(s => s[4] && s[0] === P.peer)) this.sit(P.peer, String(P.f.u).slice(0, 40), clamp(Math.floor(num(P.f.w)), 0, 4)); if (!this.seat) this.sit(me, this.pid, this.want);
     const A = this.seats, n = A.length, open = R.st === 'L' || (R.v?.ph === 'O' && R.v.end);
     if (open) for (const s of A) { const w = s[0] === me ? this.want : clamp(Math.floor(num(this.ps[s[0]].f.w, s[2])), 0, 4); if (w !== s[2] && !A.some(q => q[2] === w)) s[2] = w; }
-    // two people who each opened a game at the same moment end up in one
-    if (n === 1 && R.st === 'L' && now - this.born > 600) { const o = this.hosts().filter(P => P.R.g !== this.gid && this.free(P.R)).sort((a, b) => b.R.S.filter(s => s[4]).length - a.R.S.filter(s => s[4]).length)[0]; if (o && (o.R.st === 'P' || o.R.S.filter(s => s[4]).length > 1 || o.R.g < this.gid)) { this.enter(o.R.g, now); return; } }
+    // two waiting rooms at the same moment end up in one, and a waiting room moves into a game that is already going
+    if (R.st === 'L' && now - this.born > 600) { const c = P => P.R.S.filter(s => s[4]).length, o = this.hosts().filter(P => P.R.g !== this.gid && PETS.length - c(P) >= n).sort((a, b) => c(b) - c(a))[0]; if (o && (o.R.st === 'P' || c(o) > n || (c(o) === n && o.R.g < this.gid))) { this.enter(o.R.g, now); return; } }
     if (R.st === 'L') { const go = this.start || A.some(s => this.ps[s[0]]?.f.go), min = this.mode === 'vs' ? 2 : 1; if (n < 2) this.cd = 0; else this.cd ||= now + 8000; R.c = this.cd ? Math.max(0, Math.ceil((this.cd - now) / 1000)) : 0; if (n >= min && (go || n === PETS.length || (this.cd && now > this.cd))) { R.st = 'P'; R.c = 0; if (this.mode === 'vs') this.round(now, true); } return; }
     if (this.mode === 'vs') this.referee(now, me, A); else R.n = Math.max(R.n, Math.min(20999, this.ep));
   },
