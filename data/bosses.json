@@ -1,0 +1,22 @@
+[
+  {"id": "suckubus", "name": "The Suckubus", "hp": 2610, "dmg": 14, "speed": 130, "w": 230, "h": 170, "move": "ground", "attacks": [["charge", "suck"], ["lob"]], "hue": 350},
+  {"id": "lawnorder", "name": "Lawn & Order", "hp": 2900, "dmg": 15, "speed": 150, "w": 250, "h": 180, "move": "ground", "attacks": [["charge", "fan"], ["mines"]], "hue": 110},
+  {"id": "fetch22", "name": "Fetch-22", "hp": 3045, "dmg": 14, "speed": 120, "w": 200, "h": 230, "move": "hop", "attacks": [["bounceballs", "slam"], ["lob"]], "hue": 60},
+  {"id": "disservice", "name": "Customer Disservice", "hp": 3335, "dmg": 14, "speed": 90, "w": 220, "h": 220, "move": "ground", "attacks": [["fan", "summon"], ["rain", "homing"]], "hue": 200, "turn": 2.5},
+  {"id": "grindfather", "name": "The Grindfather", "hp": 3915, "dmg": 16, "speed": 100, "w": 250, "h": 240, "move": "ground", "attacks": [["lob", "suck"], ["charge", "wave"]], "hue": 5},
+  {"id": "carpool", "name": "Carpool Tunnel", "hp": 3770, "dmg": 17, "speed": 190, "w": 330, "h": 150, "move": "ground", "attacks": [["charge", "fan"], ["mines", "wave"]], "hue": 215},
+  {"id": "clog", "name": "Clog Almighty", "hp": 3915, "dmg": 16, "speed": 95, "w": 240, "h": 230, "move": "hop", "attacks": [["slam", "lob"], ["rain", "wave"]], "hue": 85},
+  {"id": "throb", "name": "Throb", "hp": 3770, "dmg": 15, "speed": 150, "w": 190, "h": 210, "move": "hover", "attacks": [["homing", "spiral"], ["charge", "fan"]], "hue": 330},
+  {"id": "feelnothing", "name": "Dr. Feelnothing", "hp": 4060, "dmg": 17, "speed": 140, "w": 200, "h": 240, "move": "hover", "attacks": [["laser", "burst"], ["summon", "blades"]], "hue": 175},
+  {"id": "algorithm", "name": "The Algorithm", "hp": 4640, "dmg": 16, "speed": 120, "w": 270, "h": 270, "move": "hover", "attacks": [["spiral", "laser"], ["summon", "homing"]], "hue": 285},
+  {"id": "clucker", "name": "Mother Clucker", "hp": 4350, "dmg": 17, "speed": 140, "w": 240, "h": 230, "move": "hop", "attacks": [["lob", "slam"], ["summon", "rain"]], "hue": 45},
+  {"id": "bearmin", "name": "Bear Minimum", "hp": 4930, "dmg": 20, "speed": 130, "w": 240, "h": 260, "move": "ground", "attacks": [["charge", "slam"], ["wave", "fan"]], "hue": 25, "turn": 1.5},
+  {"id": "wheel", "name": "The Unfairest Wheel", "hp": 4930, "dmg": 18, "speed": 170, "w": 280, "h": 290, "move": "ground", "attacks": [["charge", "rain"], ["spiral", "wave"]], "hue": 310},
+  {"id": "beth", "name": "Blue Screen of Beth", "hp": 4785, "dmg": 17, "speed": 110, "w": 210, "h": 240, "move": "teleport", "attacks": [["laser", "burst"], ["floor", "homing"]], "hue": 210},
+  {"id": "peer", "name": "Peer Review", "hp": 5365, "dmg": 15, "speed": 100, "w": 280, "h": 240, "move": "hover", "attacks": [["fan", "burst"], ["laser", "spiral"]], "hue": 255},
+  {"id": "mancatcher", "name": "The Mancatcher", "hp": 5365, "dmg": 20, "speed": 150, "w": 230, "h": 250, "move": "ground", "attacks": [["charge", "wave"], ["suck", "mines"]], "hue": 30},
+  {"id": "remains", "name": "Human Remains", "hp": 5510, "dmg": 18, "speed": 120, "w": 210, "h": 250, "move": "teleport", "attacks": [["fan", "summon"], ["homing", "rain"]], "hue": 270},
+  {"id": "cuddles", "name": "Project Cuddles", "hp": 6670, "dmg": 22, "speed": 95, "w": 300, "h": 300, "move": "hop", "attacks": [["slam", "suck"], ["wave", "rain"]], "hue": 0},
+  {"id": "fineprint", "name": "The Fine Print", "hp": 5945, "dmg": 20, "speed": 130, "w": 260, "h": 260, "move": "hover", "attacks": [["blades", "laser"], ["fan", "floor"]], "hue": 48},
+  {"id": "buddy", "name": "BUDDY", "hp": 9280, "dmg": 20, "speed": 130, "w": 260, "h": 280, "move": "teleport", "attacks": [["laser", "fan", "homing"], ["spiral", "floor", "summon"], ["rain", "wave", "burst"]], "hue": 190}
+]

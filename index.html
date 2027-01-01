@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Feral Five</title>
+<link rel="icon" href="art/sprites/face_dog.webp">
+<meta property="og:title" content="Feral Five">
+<meta property="og:image" content="https://nuttyboyz.github.io/feral-five/art/world/poster.webp">
+<meta name="description" content="A bloody, foul-mouthed 2D platformer roguelike for phones. Pick one of five feuding pets, a dog, cat, parrot, hamster or turtle, and shoot through 20 stages of robots and bosses. Has one-on-one versus fights against the computer or a friend, online co-op and versus with a queue, power-ups, skill trees, a daily run and an endless arena.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <canvas id="game"></canvas>
+  <div id="pad"></div>
+  <section id="hud" hidden>
+    <div id="me"><canvas id="meFace" width="132" height="132"></canvas><div class="bars"><div class="nm"><b id="meName"></b><span id="lvl"></span></div><div class="bar hp"><i id="hpLag"></i><i id="hp"></i><span id="hpT"></span></div><div class="bar xp"><i id="xp"></i></div></div></div>
+    <div id="mates"></div>
+    <div id="vs" hidden></div>
+    <div id="tr"><div id="score">0</div><div id="combo"></div></div>
+    <button id="bPause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+    <div id="bossbar" hidden><b id="bossN"></b><div class="bar"><i id="bossLag"></i><i id="bossHp"></i></div></div>
+  </section>
+  <div id="controls" hidden>
+    <div id="stick"><div id="knob"></div></div>
+    <button id="bFire" class="act"><svg viewBox="0 0 24 24"><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="1.2"/></svg><span>Fire</span></button>
+    <button id="bJump" class="act"><svg viewBox="0 0 24 24"><path d="M5 13l7-7 7 7M5 20l7-7 7 7"/></svg><span>Jump</span></button>
+    <button id="bDash" class="act"><svg viewBox="0 0 24 24"><path d="M4 5l7 7-7 7M12 5l7 7-7 7"/></svg><span>Dash</span></button>
+    <button id="bSpec" class="act"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 6 6.4.6-4.900 4.200 1.500 6.300L12 16.700 6.400 20.100l1.500-6.300L3 9.600 9.400 9z"/></svg><span>Special</span><em id="specCd"></em></button>
+  </div>
+  <div id="banner" aria-live="polite"><b></b><span></span></div>
+  <div id="bosscard"><b></b><span></span></div>
+  <div id="talk" hidden><canvas width="168" height="168"></canvas><div><b></b><p></p></div><small>Tap to continue</small></div>
+  <div id="toasts"></div>
+  <section id="screen"></section>
+</main>
+<script src="js/web.js"></script>
+<script src="audio/audio.js"></script>
+<script src="js/core.js"></script>
+<script src="js/screen.js"></script>
+<script src="js/input.js"></script>
+<script src="js/world.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/player.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/game.js"></script>
+<script src="js/toon.js"></script>
+<script src="js/render.js"></script>
+<script src="js/online.js"></script>
+<script src="js/vs.js"></script>
+<script src="js/net.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

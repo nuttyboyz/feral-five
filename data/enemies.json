@@ -1,0 +1,19 @@
+{
+  "vacbot": {"name": "Vacbot", "hp": 34, "dmg": 12, "speed": 120, "xp": 2, "score": 50, "w": 70, "h": 40, "charge": 560, "flesh": 0.2},
+  "toaster": {"name": "Burnt Toaster", "hp": 30, "dmg": 10, "speed": 150, "xp": 2, "score": 60, "w": 54, "h": 58, "cd": 2.1, "flesh": 0.1},
+  "quad": {"name": "Snitch Drone", "hp": 26, "dmg": 9, "speed": 170, "xp": 2, "score": 70, "w": 60, "h": 40, "fly": true, "cd": 1.9, "flesh": 0},
+  "cuddlebot": {"name": "Cuddlebot", "hp": 62, "dmg": 16, "speed": 135, "xp": 3, "score": 90, "w": 64, "h": 96, "flesh": 0.9},
+  "turret": {"name": "Doorbell Turret", "hp": 52, "dmg": 8, "speed": 0, "xp": 3, "score": 80, "w": 56, "h": 60, "cd": 2.4, "flesh": 0},
+  "shieldbot": {"name": "Mall Cop 3000", "hp": 78, "dmg": 15, "speed": 105, "xp": 4, "score": 120, "w": 68, "h": 104, "flesh": 0.4},
+  "sniper": {"name": "Neighbourhood Watch", "hp": 44, "dmg": 24, "speed": 90, "xp": 4, "score": 130, "w": 56, "h": 104, "cd": 3.2, "flesh": 0.3},
+  "bomber": {"name": "Rolling Thunder", "hp": 28, "dmg": 20, "speed": 300, "xp": 3, "score": 90, "w": 52, "h": 52, "flesh": 0.2},
+  "brute": {"name": "Alpha Unit", "hp": 240, "dmg": 20, "speed": 75, "xp": 10, "score": 350, "w": 120, "h": 150, "cd": 2.8, "flesh": 0.6},
+  "leash": {"name": "Leash Drone", "hp": 58, "dmg": 11, "speed": 130, "xp": 5, "score": 250, "w": 62, "h": 46, "fly": true, "cd": 1.7, "flesh": 0},
+  "mowzer": {"name": "Mowzer", "hp": 62, "dmg": 15, "speed": 110, "xp": 4, "score": 120, "w": 92, "h": 66, "charge": 700, "cd": 2.2, "flesh": 0.2},
+  "magnetron": {"name": "Magnetron", "hp": 84, "dmg": 13, "speed": 70, "xp": 5, "score": 150, "w": 92, "h": 140, "cd": 3.4, "flesh": 0.2},
+  "weldspider": {"name": "Weldspider", "hp": 48, "dmg": 16, "speed": 150, "xp": 4, "score": 130, "w": 104, "h": 66, "cd": 2.4, "flesh": 0.1},
+  "medbot": {"name": "Medbot", "hp": 50, "dmg": 0, "speed": 95, "xp": 5, "score": 150, "w": 60, "h": 100, "cd": 3, "flesh": 0.4},
+  "sawhound": {"name": "Sawhound", "hp": 72, "dmg": 17, "speed": 235, "xp": 5, "score": 150, "w": 112, "h": 84, "cd": 1.6, "flesh": 0.5},
+  "egg": {"name": "Egg", "hp": 25, "dmg": 0, "speed": 0, "xp": 0, "score": 20, "w": 44, "h": 54, "flesh": 0.3},
+  "contract": {"name": "Clause", "hp": 40, "dmg": 0, "speed": 0, "xp": 0, "score": 50, "w": 60, "h": 80, "flesh": 0, "fly": true}
+}

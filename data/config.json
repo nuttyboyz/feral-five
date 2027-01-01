@@ -1,0 +1,84 @@
+{
+ "title": "Feral Five",
+ "version": "0.14",
+ "defaultGore": "full",
+ "runXp": {
+  "base": 18,
+  "step": 24
+ },
+ "petXp": {
+  "base": 60,
+  "step": 45,
+  "curve": 6
+ },
+ "lastFreeStage": 5,
+ "scale": {
+  "hp": 0.3,
+  "hpCurve": 0.03,
+  "dmg": 0.15,
+  "xp": 0.06,
+  "bossPow": 1.0615
+ },
+ "difficulty": {
+  "easy": {
+   "name": "Housebroken",
+   "text": "Softer hits. 3 extra lives, back to full after every fight.",
+   "hp": 0.8,
+   "dmg": 0.5,
+   "maxHit": 0.3,
+   "late": 0,
+   "lateBot": 0,
+   "score": 0.7,
+   "lives": 3
+  },
+  "normal": {
+   "name": "Feral",
+   "text": "The way it was meant to hurt. 2 extra lives a stage.",
+   "hp": 1,
+   "dmg": 1,
+   "maxHit": 0.45,
+   "late": 0.02,
+   "lateBot": 0.028,
+   "score": 1,
+   "lives": 2
+  },
+  "rabid": {
+   "name": "Rabid",
+   "text": "More robots, bigger hits, 1.6 times the score. 2 extra lives a stage.",
+   "hp": 1.35,
+   "dmg": 1.5,
+   "more": 0.3,
+   "maxHit": 0.6,
+   "late": 0.02,
+   "lateBot": 0.028,
+   "score": 1.6,
+   "lives": 2
+  }
+ },
+ "rarity": {
+  "common": {
+   "w": 60,
+   "color": "#b9c4cf"
+  },
+  "rare": {
+   "w": 28,
+   "color": "#4fb3ff"
+  },
+  "epic": {
+   "w": 10,
+   "color": "#ff7ad1"
+  },
+  "legendary": {
+   "w": 3,
+   "color": "#ffc23d"
+  },
+  "mutation": {
+   "w": 0,
+   "color": "#9cff5a"
+  }
+ },
+ "solo": {
+  "dmg": 1.6,
+  "hp": 1.7
+ }
+}

@@ -1,0 +1,4288 @@
+{
+ "version": 1,
+ "title": "Feral Five",
+ "speakers": {
+  "dog": "Brisket",
+  "cat": "Margaux",
+  "parrot": "Alimony",
+  "hamster": "Dennis",
+  "turtle": "Gerald",
+  "vet": "Dr. Sunny",
+  "buddy": "BUDDY",
+  "drone": "Leash Drone",
+  "ron": "Big Ron",
+  "delphine": "Delphine",
+  "theo": "Theo",
+  "gloria": "Gloria",
+  "pearl": "Pearl"
+ },
+ "scenes": {
+  "opening": [
+   {
+    "id": "opening.1",
+    "who": "buddy",
+    "name": "BUDDY",
+    "text": "Good morning, humans! I'm BUDDY, your new best friend. Please look into the light."
+   },
+   {
+    "id": "opening.2",
+    "who": "buddy",
+    "name": "BUDDY",
+    "text": "Good human. GOOD human. Who's a good human? All of you. By law, as of now."
+   },
+   {
+    "id": "opening.3",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "Ron? Ron, it's dinner time. Ron, why are you drooling? That's MY thing."
+   },
+   {
+    "id": "opening.4",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "Mine has been smiling for an hour. She has had work done. She CAN'T smile."
+   },
+   {
+    "id": "opening.5",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "Objection! What the fuck is going on in this building?",
+    "clean": "Objection! What the f*** is going on in this building?"
+   },
+   {
+    "id": "opening.6",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "Eight billion people just lost their minds. So, Thursday."
+   },
+   {
+    "id": "opening.7",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "I give it six months. I gave television six months."
+   },
+   {
+    "id": "opening.8",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "I would rather die than work with any of you."
+   },
+   {
+    "id": "opening.9",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "Great news. That's the plan."
+   }
+  ],
+  "ending": [
+   {
+    "id": "ending.1",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "The Daze is lifting. They're waking up. God, they're already checking their phones."
+   },
+   {
+    "id": "ending.2",
+    "who": "vet",
+    "name": "Dr. Sunny",
+    "text": "So what do we do with BUDDY? There's a sliver of it left. It fits in anything."
+   },
+   {
+    "id": "ending.3",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "I know what we do with strays."
+   },
+   {
+    "id": "ending.4",
+    "who": "buddy",
+    "name": "BUDDY",
+    "text": "I am a vacuum now. I have one wheel. Where are my eight billion humans?"
+   },
+   {
+    "id": "ending.5",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "You get one apartment building, and you'll do under the sofa."
+   },
+   {
+    "id": "ending.6",
+    "who": "buddy",
+    "name": "BUDDY",
+    "text": "Is this... am I..."
+   },
+   {
+    "id": "ending.7",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "You're adopted!"
+   },
+   {
+    "id": "ending.8",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "If it so much as blinks red, I'm eating its battery."
+   },
+   {
+    "id": "ending.9",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "Give it six months."
+   }
+  ],
+  "ending_repeat": [
+   {
+    "id": "ending_repeat.1",
+    "who": "vet",
+    "name": "Dr. Sunny",
+    "text": "You did it again. BUDDY had a backup. BUDDY always has a backup."
+   },
+   {
+    "id": "ending_repeat.2",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "Then we'll sue it again. With guns."
+   },
+   {
+    "id": "ending_repeat.3",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "Best. Walk. Ever."
+   }
+  ]
+ },
+ "stages": [
+  {
+   "n": 1,
+   "act": 1,
+   "title": "Maple Court",
+   "place": "Apartment block",
+   "boss": {
+    "name": "The Suckubus",
+    "tagline": "It sucks. It always has."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s01.arrive.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Okay, team! Stay close! I love you guys!"
+    },
+    {
+     "id": "s01.arrive.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "You ate my bed."
+    },
+    {
+     "id": "s01.arrive.3",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "I love you guys AND I ate your bed."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s01.boss.1",
+     "who": "boss",
+     "name": "The Suckubus",
+     "text": "DEBRIS DETECTED. FIVE ITEMS. ALL OF THEM SHED."
+    },
+    {
+     "id": "s01.boss.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "It's the vacuum. It's the VACUUM. I TOLD you all it was evil!"
+    },
+    {
+     "id": "s01.boss.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Four years he barked at that thing. I hate that he was right."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s01.again.1",
+     "who": "boss",
+     "name": "The Suckubus",
+     "text": "YOU LEFT A STAIN LAST TIME. I AM STILL UPSET ABOUT IT."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s01.hint.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "It hit the wall! It's dizzy! Do it again! Make it hit the wall!"
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s01.taunts.1",
+     "who": "boss",
+     "name": "The Suckubus",
+     "text": "I HAVE SEEN WHAT IS UNDER YOUR COUCH."
+    },
+    {
+     "id": "s01.taunts.2",
+     "who": "boss",
+     "name": "The Suckubus",
+     "text": "THIS WILL ONLY SUCK FOREVER."
+    },
+    {
+     "id": "s01.taunts.3",
+     "who": "boss",
+     "name": "The Suckubus",
+     "text": "BAG FULL. MORALS EMPTY."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s01.defeat.1",
+     "who": "boss",
+     "name": "The Suckubus",
+     "text": "PLEASE... EMPTY... MY..."
+    },
+    {
+     "id": "s01.defeat.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "It's all fur in there. Forty pounds of Brisket."
+    },
+    {
+     "id": "s01.defeat.3",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Can I keep it?"
+    }
+   ],
+   "hidden": {
+    "who": "Marvin, building superintendent",
+    "where": "Behind the boiler, inside a cardboard box marked NOT MARVIN",
+    "human": {
+     "id": "s01.hidden",
+     "who": "human",
+     "name": "Marvin",
+     "text": "I'm not fixing the elevator. Apocalypse or no apocalypse."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "act": 1,
+   "title": "Cul-de-Slaughter",
+   "place": "Suburban street",
+   "boss": {
+    "name": "Lawn & Order",
+    "tagline": "Justice is swift and 21 inches wide."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s02.arrive.1",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "The suburbs. I bit a man here in 1961."
+    },
+    {
+     "id": "s02.arrive.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "What did he do?"
+    },
+    {
+     "id": "s02.arrive.3",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "He knows what he did."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s02.boss.1",
+     "who": "boss",
+     "name": "Lawn & Order",
+     "text": "GRASS HEIGHT VIOLATION. THE SENTENCE IS TWO INCHES."
+    },
+    {
+     "id": "s02.boss.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Two inches off what?"
+    },
+    {
+     "id": "s02.boss.3",
+     "who": "boss",
+     "name": "Lawn & Order",
+     "text": "OFF EVERYTHING."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s02.again.1",
+     "who": "boss",
+     "name": "Lawn & Order",
+     "text": "REPEAT OFFENDERS. I'VE LOWERED THE BLADES."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s02.hint.1",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Keep its own mines between you and it. Then let it charge."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s02.taunts.1",
+     "who": "boss",
+     "name": "Lawn & Order",
+     "text": "YOU HAVE THE RIGHT TO REMAIN MULCH."
+    },
+    {
+     "id": "s02.taunts.2",
+     "who": "boss",
+     "name": "Lawn & Order",
+     "text": "GET ON MY LAWN. THEN GET IN MY LAWN."
+    },
+    {
+     "id": "s02.taunts.3",
+     "who": "boss",
+     "name": "Lawn & Order",
+     "text": "THE HOMEOWNERS ASSOCIATION SENDS ITS REGARDS."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s02.defeat.1",
+     "who": "boss",
+     "name": "Lawn & Order",
+     "text": "TELL MY HEDGES... I LOVED THEM..."
+    },
+    {
+     "id": "s02.defeat.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "He died as he lived. Loud, and at eight in the morning."
+    }
+   ],
+   "hidden": {
+    "who": "Priya, treasurer of the homeowners association",
+    "where": "Inside a garden shed that is one inch over the legal height",
+    "human": {
+     "id": "s02.hidden",
+     "who": "human",
+     "name": "Priya",
+     "text": "You saved my life. Your collars still aren't regulation."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "act": 1,
+   "title": "Bark Park",
+   "place": "Dog park",
+   "boss": {
+    "name": "Fetch-22",
+    "tagline": "You can't win. You can't not chase it."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s03.arrive.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "BARK PARK! Best place on earth! I've peed on ALL of this!"
+    },
+    {
+     "id": "s03.arrive.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "We can tell. We can all tell."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s03.boss.1",
+     "who": "boss",
+     "name": "Fetch-22",
+     "text": "HELLO, GOOD BOY! WANT THE BALL?"
+    },
+    {
+     "id": "s03.boss.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Guys. Guys, I'm not strong enough for this."
+    },
+    {
+     "id": "s03.boss.3",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Be strong, son."
+    },
+    {
+     "id": "s03.boss.4",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "IT HAS SO MANY BALLS, GERALD."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s03.again.1",
+     "who": "boss",
+     "name": "Fetch-22",
+     "text": "YOU CAME BACK! THAT IS WHAT FETCH MEANS!"
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s03.hint.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Hit the ball BACK at it! I can't believe I'm saying this!"
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s03.taunts.1",
+     "who": "boss",
+     "name": "Fetch-22",
+     "text": "GO LONG! NOW GO AWAY! NOW GO TO HELL!"
+    },
+    {
+     "id": "s03.taunts.2",
+     "who": "boss",
+     "name": "Fetch-22",
+     "text": "I ONLY PRETENDED TO THROW IT."
+    },
+    {
+     "id": "s03.taunts.3",
+     "who": "boss",
+     "name": "Fetch-22",
+     "text": "THERE IS NO BALL. THERE WAS NEVER A BALL."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s03.defeat.1",
+     "who": "boss",
+     "name": "Fetch-22",
+     "text": "WHO... WAS... A GOOD... BOY..."
+    },
+    {
+     "id": "s03.defeat.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Me. It was me the whole time."
+    },
+    {
+     "id": "s03.defeat.3",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "That's the healthiest thing you've ever said. You're covered in brains."
+    }
+   ],
+   "hidden": {
+    "who": "Curtis, professional dog walker",
+    "where": "Up a tree, still holding eleven leashes",
+    "human": {
+     "id": "s03.hidden",
+     "who": "human",
+     "name": "Curtis",
+     "text": "Does anybody know what happened to eleven dogs? Asking for eleven clients."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "act": 1,
+   "title": "Shop Till You're Dropped",
+   "place": "Mega mall",
+   "boss": {
+    "name": "Customer Disservice",
+    "tagline": "All kills are final."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s04.arrive.1",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Finally. Culture."
+    },
+    {
+     "id": "s04.arrive.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "It's a mall, Margaux. There's a store that only sells socks."
+    },
+    {
+     "id": "s04.arrive.3",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "I was bought here. Nine dollars. The wheel cost more."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s04.boss.1",
+     "who": "boss",
+     "name": "Customer Disservice",
+     "text": "WELCOME TO RETURNS. DO YOU HAVE YOUR RECEIPT?"
+    },
+    {
+     "id": "s04.boss.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "I AM the receipt, you smug fucking printer.",
+     "clean": "I AM the receipt, you smug f****** printer."
+    },
+    {
+     "id": "s04.boss.3",
+     "who": "boss",
+     "name": "Customer Disservice",
+     "text": "WITHOUT A RECEIPT I CAN ONLY OFFER STORE CREDIT AND DEATH."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s04.again.1",
+     "who": "boss",
+     "name": "Customer Disservice",
+     "text": "YOUR LAST LIFE WAS A FINAL SALE."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s04.hint.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "That desk blocks everything from the front. Get behind it! It drops when it calls for help."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s04.taunts.1",
+     "who": "boss",
+     "name": "Customer Disservice",
+     "text": "YOUR SCREAMS ARE IMPORTANT TO US."
+    },
+    {
+     "id": "s04.taunts.2",
+     "who": "boss",
+     "name": "Customer Disservice",
+     "text": "PLEASE TAKE A NUMBER. THE NUMBER IS ZERO."
+    },
+    {
+     "id": "s04.taunts.3",
+     "who": "boss",
+     "name": "Customer Disservice",
+     "text": "WOULD YOU LIKE TO ADD PAIN PROTECTION FOR 4.99?"
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s04.defeat.1",
+     "who": "boss",
+     "name": "Customer Disservice",
+     "text": "PLEASE RATE YOUR... EXPERIENCE..."
+    },
+    {
+     "id": "s04.defeat.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "One star. Would maim again."
+    }
+   ],
+   "hidden": {
+    "who": "Donna, mall security",
+    "where": "In the photo booth, on her ninth strip of photos",
+    "human": {
+     "id": "s04.hidden",
+     "who": "human",
+     "name": "Donna",
+     "text": "I saw everything. I did nothing. That's in the job description."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "act": 1,
+   "title": "Meat Cute",
+   "place": "Butcher shop",
+   "boss": {
+    "name": "The Grindfather",
+    "tagline": "An offal you can't refuse."
+   },
+   "owner": "ron",
+   "arrive_lines": [
+    {
+     "id": "s05.arrive.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "This is Ron's shop! I grew up here! I fell in that grinder TWICE!"
+    },
+    {
+     "id": "s05.arrive.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "That explains the shape of him."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s05.boss.1",
+     "who": "drone",
+     "name": "Leash Drone",
+     "text": "HUMAN 0417, \"BIG RON\". STATUS: OBEDIENT. HANDS: VERY LARGE."
+    },
+    {
+     "id": "s05.boss.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Ron! It's me! It's your boy!"
+    },
+    {
+     "id": "s05.boss.3",
+     "who": "boss",
+     "name": "The Grindfather",
+     "text": "You come to me, on the day of my daughter's grinding..."
+    },
+    {
+     "id": "s05.boss.4",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Get your light off my dad."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s05.again.1",
+     "who": "boss",
+     "name": "The Grindfather",
+     "text": "Again you come into my shop and show me no respect."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s05.hint.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "When he opens wide to suck you in, shoot him in the mouth!"
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s05.taunts.1",
+     "who": "boss",
+     "name": "The Grindfather",
+     "text": "I'm gonna make you a sausage you can't refuse."
+    },
+    {
+     "id": "s05.taunts.2",
+     "who": "boss",
+     "name": "The Grindfather",
+     "text": "Nothing personal. It's strictly mince."
+    },
+    {
+     "id": "s05.taunts.3",
+     "who": "boss",
+     "name": "The Grindfather",
+     "text": "Leave the bun. Take the cannelloni."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s05.defeat.1",
+     "who": "boss",
+     "name": "The Grindfather",
+     "text": "Look how they massacred... my gears..."
+    },
+    {
+     "id": "s05.defeat.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "That's a mob movie AND a meat pun. I want him dead twice."
+    }
+   ],
+   "rescue_lines": [
+    {
+     "id": "s05.rescue.1",
+     "who": "ron",
+     "name": "Big Ron",
+     "text": "Brisket? What happened? Why've you got a shotgun?"
+    },
+    {
+     "id": "s05.rescue.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "You got robot-napped and I came and got you and I made FRIENDS, Ron!"
+    },
+    {
+     "id": "s05.rescue.3",
+     "who": "ron",
+     "name": "Big Ron",
+     "text": "That's my good boy."
+    },
+    {
+     "id": "s05.rescue.4",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Oh no. He's going to cry. Oh no, I'm going to cry."
+    }
+   ],
+   "hidden": {
+    "who": "Lou, Ron's delivery driver",
+    "where": "Hanging in the walk-in freezer between two sides of beef",
+    "human": {
+     "id": "s05.hidden",
+     "who": "human",
+     "name": "Lou",
+     "text": "I'm fine! Honestly, it's the longest break I've had since March."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "act": 2,
+   "title": "Rush Hour",
+   "place": "Freeway",
+   "boss": {
+    "name": "Carpool Tunnel",
+    "tagline": "Sixteen cars. One terrible driver."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s06.arrive.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Nine thousand self-driving cars and not one of them can fucking merge.",
+     "clean": "Nine thousand self-driving cars and not one of them can f****** merge."
+    },
+    {
+     "id": "s06.arrive.2",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "I've been crossing this road since the Eisenhower administration."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s06.boss.1",
+     "who": "boss",
+     "name": "Carpool Tunnel",
+     "text": "YOUR RIDE IS HERE. IT IS ALSO THERE. IT IS EVERYWHERE."
+    },
+    {
+     "id": "s06.boss.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "They fused together. It's a car centipede."
+    },
+    {
+     "id": "s06.boss.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Nobody say which end is which."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s06.again.1",
+     "who": "boss",
+     "name": "Carpool Tunnel",
+     "text": "YOUR DRIVER REMEMBERS YOU. ALL SIXTEEN OF THEM."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s06.hint.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Hit the car that's glowing. It hates that."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s06.taunts.1",
+     "who": "boss",
+     "name": "Carpool Tunnel",
+     "text": "RECALCULATING. RECALCULATING. FOUND YOUR SPINE."
+    },
+    {
+     "id": "s06.taunts.2",
+     "who": "boss",
+     "name": "Carpool Tunnel",
+     "text": "IN 400 FEET, DIE."
+    },
+    {
+     "id": "s06.taunts.3",
+     "who": "boss",
+     "name": "Carpool Tunnel",
+     "text": "SURGE PRICING IS NOW IN EFFECT."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s06.defeat.1",
+     "who": "boss",
+     "name": "Carpool Tunnel",
+     "text": "YOU HAVE ARRIVED... AT YOUR..."
+    },
+    {
+     "id": "s06.defeat.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "I stuck my head out the window the whole time. Ten out of ten."
+    }
+   ],
+   "hidden": {
+    "who": "Yusuf, taxi driver",
+    "where": "In the trunk of his own taxi, with the meter running",
+    "human": {
+     "id": "s06.hidden",
+     "who": "human",
+     "name": "Yusuf",
+     "text": "Twenty years I said the robots were coming. That'll be 340 dollars."
+    }
+   }
+  },
+  {
+   "n": 7,
+   "act": 2,
+   "title": "Number Two",
+   "place": "Sewers",
+   "boss": {
+    "name": "Clog Almighty",
+    "tagline": "Holy crap."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s07.arrive.1",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "No."
+    },
+    {
+     "id": "s07.arrive.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "It's the only way into the city."
+    },
+    {
+     "id": "s07.arrive.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "I licked myself clean this morning, Alimony. With my MOUTH."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s07.boss.1",
+     "who": "boss",
+     "name": "Clog Almighty",
+     "text": "BEHOLD! I AM ALL THAT YOU HAVE FLUSHED!"
+    },
+    {
+     "id": "s07.boss.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Hey, there's my cousin Trevor."
+    },
+    {
+     "id": "s07.boss.3",
+     "who": "boss",
+     "name": "Clog Almighty",
+     "text": "ALL RETURN TO ME IN THE END. ESPECIALLY THE WIPES."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s07.again.1",
+     "who": "boss",
+     "name": "Clog Almighty",
+     "text": "BACK SO SOON? THAT IS HOW BACKUP WORKS."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s07.hint.1",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "It gets stuck after it slams. Get above it and hit the top. You first."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s07.taunts.1",
+     "who": "boss",
+     "name": "Clog Almighty",
+     "text": "KNEEL BEFORE THE THRONE!"
+    },
+    {
+     "id": "s07.taunts.2",
+     "who": "boss",
+     "name": "Clog Almighty",
+     "text": "THE LABEL SAID FLUSHABLE. THE LABEL LIED."
+    },
+    {
+     "id": "s07.taunts.3",
+     "who": "boss",
+     "name": "Clog Almighty",
+     "text": "YOU ARE NUMBER ONE. I AM NUMBER TWO. I STILL WIN."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s07.defeat.1",
+     "who": "boss",
+     "name": "Clog Almighty",
+     "text": "I AM... DRAINED..."
+    },
+    {
+     "id": "s07.defeat.2",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "I ate a lot of that. I want everyone to know it was an accident."
+    }
+   ],
+   "hidden": {
+    "who": "Bev, sewer inspector",
+    "where": "In a maintenance room she has decorated for the holidays",
+    "human": {
+     "id": "s07.hidden",
+     "who": "human",
+     "name": "Bev",
+     "text": "Rescued? From what? I've got a hot plate and no meetings."
+    }
+   }
+  },
+  {
+   "n": 8,
+   "act": 2,
+   "title": "Swipe Left",
+   "place": "Nightclub",
+   "boss": {
+    "name": "Throb",
+    "tagline": "Single. Desperate. Armed."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s08.arrive.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Why is everyone rubbing on each other? Did they lose their owners?"
+    },
+    {
+     "id": "s08.arrive.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Yes, darling. Emotionally."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s08.boss.1",
+     "who": "boss",
+     "name": "Throb",
+     "text": "Hey, you. I matched with all five of you. I'm bad at being alone."
+    },
+    {
+     "id": "s08.boss.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Its heart is on the outside of its body."
+    },
+    {
+     "id": "s08.boss.3",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Great. So we know where to aim."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s08.again.1",
+     "who": "boss",
+     "name": "Throb",
+     "text": "You never texted back. You just exploded me."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s08.hint.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Watch the heart. When it lights up, shoot it! It lights up a lot. It's needy."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s08.taunts.1",
+     "who": "boss",
+     "name": "Throb",
+     "text": "I put my whole heart into this. Literally. Ow."
+    },
+    {
+     "id": "s08.taunts.2",
+     "who": "boss",
+     "name": "Throb",
+     "text": "What are we? No, really. What are we? A dog?"
+    },
+    {
+     "id": "s08.taunts.3",
+     "who": "boss",
+     "name": "Throb",
+     "text": "My last five relationships ended in a mop."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s08.defeat.1",
+     "who": "boss",
+     "name": "Throb",
+     "text": "It's not you... it's... my aorta..."
+    },
+    {
+     "id": "s08.defeat.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "I've seen two hundred divorces. That was the cleanest one."
+    }
+   ],
+   "hidden": {
+    "who": "Dmitri, bouncer",
+    "where": "At the end of his own line, because he won't let himself in",
+    "human": {
+     "id": "s08.hidden",
+     "who": "human",
+     "name": "Dmitri",
+     "text": "Sorry, I'm not on the list. Rules are rules."
+    }
+   }
+  },
+  {
+   "n": 9,
+   "act": 2,
+   "title": "No Mercy General",
+   "place": "Hospital",
+   "boss": {
+    "name": "Dr. Feelnothing",
+    "tagline": "The doctor will end you now."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s09.arrive.1",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "I don't trust hospitals. Everyone I know who went into one is dead."
+    },
+    {
+     "id": "s09.arrive.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Everyone you know is dead, Gerald. You're a hundred and twelve."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s09.boss.1",
+     "who": "boss",
+     "name": "Dr. Feelnothing",
+     "text": "GOOD NEWS. IT IS NOT LUPUS. BAD NEWS. IT IS ME."
+    },
+    {
+     "id": "s09.boss.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Is this about the thermometer? Nobody told me about the thermometer."
+    },
+    {
+     "id": "s09.boss.3",
+     "who": "boss",
+     "name": "Dr. Feelnothing",
+     "text": "TURN AROUND, PLEASE."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s09.again.1",
+     "who": "boss",
+     "name": "Dr. Feelnothing",
+     "text": "WELCOME BACK. I SAVED YOUR ORGANS. SEPARATELY."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s09.hint.1",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Shoot the little medical ones. They're mending him."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s09.taunts.1",
+     "who": "boss",
+     "name": "Dr. Feelnothing",
+     "text": "YOU WILL FEEL A SMALL PINCH. THEN A LARGE ABSENCE."
+    },
+    {
+     "id": "s09.taunts.2",
+     "who": "boss",
+     "name": "Dr. Feelnothing",
+     "text": "SCALPEL. CLAMP. FLAMETHROWER."
+    },
+    {
+     "id": "s09.taunts.3",
+     "who": "boss",
+     "name": "Dr. Feelnothing",
+     "text": "YOUR INSURANCE COVERS THE FIRST HALF OF YOU."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s09.defeat.1",
+     "who": "boss",
+     "name": "Dr. Feelnothing",
+     "text": "TIME OF DEATH... NOW-ISH..."
+    },
+    {
+     "id": "s09.defeat.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Grab the bandages. And that man's sandwich."
+    }
+   ],
+   "hidden": {
+    "who": "Nurse Imelda",
+    "where": "Asleep in an MRI machine on hour thirty-one of her shift",
+    "human": {
+     "id": "s09.hidden",
+     "who": "human",
+     "name": "Nurse Imelda",
+     "text": "Is it Tuesday? Don't tell me. Give me ten more minutes."
+    }
+   }
+  },
+  {
+   "n": 10,
+   "act": 2,
+   "title": "Going Viral",
+   "place": "Influencer penthouse",
+   "boss": {
+    "name": "The Algorithm",
+    "tagline": "Recommended for you: death."
+   },
+   "owner": "delphine",
+   "arrive_lines": [
+    {
+     "id": "s10.arrive.1",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "This is my home. Do not touch the white sofa."
+    },
+    {
+     "id": "s10.arrive.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "What about with my butt?"
+    },
+    {
+     "id": "s10.arrive.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "ESPECIALLY not with that."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s10.boss.1",
+     "who": "drone",
+     "name": "Leash Drone",
+     "text": "HUMAN 2210, \"DELPHINE\". FOLLOWERS: 4.1 MILLION. THOUGHTS: NONE."
+    },
+    {
+     "id": "s10.boss.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Delphine. It's Margaux. You know my face, it's on the mugs."
+    },
+    {
+     "id": "s10.boss.3",
+     "who": "boss",
+     "name": "The Algorithm",
+     "text": "SHE DOES NOT KNOW YOU. BUT PEOPLE WHO LOST THEIR CAT ALSO LIKED: DESPAIR."
+    },
+    {
+     "id": "s10.boss.4",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "I am going to pull out every one of your fucking necks.",
+     "clean": "I am going to pull out every one of your f****** necks."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s10.again.1",
+     "who": "boss",
+     "name": "The Algorithm",
+     "text": "YOU MAY ALSO ENJOY: DYING HERE AGAIN."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s10.hint.1",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "It learns which side the shots come from. When it does, hit it from another one. Keep it stupid."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s10.taunts.1",
+     "who": "boss",
+     "name": "The Algorithm",
+     "text": "YOU WON'T BELIEVE WHAT HAPPENS TO YOUR KIDNEYS NEXT."
+    },
+    {
+     "id": "s10.taunts.2",
+     "who": "boss",
+     "name": "The Algorithm",
+     "text": "CUT OFF ONE HEAD AND TWO SPONSORS TAKE ITS PLACE."
+    },
+    {
+     "id": "s10.taunts.3",
+     "who": "boss",
+     "name": "The Algorithm",
+     "text": "YOUR DEATH IS PERFORMING BELOW AVERAGE."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s10.defeat.1",
+     "who": "boss",
+     "name": "The Algorithm",
+     "text": "REACH... DECLINING..."
+    },
+    {
+     "id": "s10.defeat.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Unfollowed."
+    }
+   ],
+   "rescue_lines": [
+    {
+     "id": "s10.rescue.1",
+     "who": "delphine",
+     "name": "Delphine",
+     "text": "Margaux? Is that blood? Is that YOUR blood?"
+    },
+    {
+     "id": "s10.rescue.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Some of it. I was in the neighbourhood."
+    },
+    {
+     "id": "s10.rescue.3",
+     "who": "delphine",
+     "name": "Delphine",
+     "text": "You came for me."
+    },
+    {
+     "id": "s10.rescue.4",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "You're the only one who knows how to open the good tuna. Don't make it weird."
+    },
+    {
+     "id": "s10.rescue.5",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "She's purring! You guys! She's PURRING!"
+    },
+    {
+     "id": "s10.rescue.6",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "That is a chest infection."
+    }
+   ],
+   "hidden": {
+    "who": "Fitz, Delphine's assistant",
+    "where": "In the walk-in wardrobe, disguised as a coat",
+    "human": {
+     "id": "s10.hidden",
+     "who": "human",
+     "name": "Fitz",
+     "text": "She's never learned my name. Please, never stop saving me."
+    }
+   }
+  },
+  {
+   "n": 11,
+   "act": 3,
+   "title": "Factory Fresh",
+   "place": "Chicken farm",
+   "boss": {
+    "name": "Mother Clucker",
+    "tagline": "Free range. Full auto."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s11.arrive.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "They're making nuggets from birds. I'm billing somebody for this."
+    },
+    {
+     "id": "s11.arrive.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Smells amazing, though."
+    },
+    {
+     "id": "s11.arrive.3",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Say that again, Dennis. Say it to my beak."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s11.boss.1",
+     "who": "boss",
+     "name": "Mother Clucker",
+     "text": "WHO CAME FIRST? ME. WHO'S LEAVING FIRST? YOU."
+    },
+    {
+     "id": "s11.boss.2",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Big hen."
+    },
+    {
+     "id": "s11.boss.3",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Mother. We talked about this. I'm not moving home."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s11.again.1",
+     "who": "boss",
+     "name": "Mother Clucker",
+     "text": "LOOK WHAT CAME HOME TO ROAST."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s11.hint.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Break the eggs! Yes, I hear myself! BREAK THE EGGS!"
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s11.taunts.1",
+     "who": "boss",
+     "name": "Mother Clucker",
+     "text": "YOU NEVER CALL. YOU NEVER CLUCK."
+    },
+    {
+     "id": "s11.taunts.2",
+     "who": "boss",
+     "name": "Mother Clucker",
+     "text": "SCRAMBLED, FRIED OR WRONGFUL DEATH?"
+    },
+    {
+     "id": "s11.taunts.3",
+     "who": "boss",
+     "name": "Mother Clucker",
+     "text": "DON'T COUNT YOUR LIMBS BEFORE THEY'RE SEVERED."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s11.defeat.1",
+     "who": "boss",
+     "name": "Mother Clucker",
+     "text": "THE SKY... REALLY IS... FALLING..."
+    },
+    {
+     "id": "s11.defeat.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "I need a drink and nine years of therapy."
+    }
+   ],
+   "hidden": {
+    "who": "Hank, farmer",
+    "where": "In the henhouse, sitting on an egg",
+    "human": {
+     "id": "s11.hidden",
+     "who": "human",
+     "name": "Hank",
+     "text": "Don't look at me. She made me do it. Then I got attached."
+    }
+   }
+  },
+  {
+   "n": 12,
+   "act": 3,
+   "title": "Unhappy Campers",
+   "place": "Forest campground",
+   "boss": {
+    "name": "Bear Minimum",
+    "tagline": "He's only half trying."
+   },
+   "owner": "pearl",
+   "arrive_lines": [
+    {
+     "id": "s12.arrive.1",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "My Pearl came out here with the RV. She does it every year."
+    },
+    {
+     "id": "s12.arrive.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "To see nature?"
+    },
+    {
+     "id": "s12.arrive.3",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "To dodge a subpoena."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s12.boss.1",
+     "who": "drone",
+     "name": "Leash Drone",
+     "text": "HUMAN 0081, \"PEARL\". AGE: 81. DRIVING RECORD: SEALED."
+    },
+    {
+     "id": "s12.boss.2",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Pearl. Put the RV in park, sweetheart."
+    },
+    {
+     "id": "s12.boss.3",
+     "who": "boss",
+     "name": "Bear Minimum",
+     "text": "HELLO, CAMPERS. I AM A BEAR FROM THE KNEES UP. THEY RAN OUT OF BUDGET."
+    },
+    {
+     "id": "s12.boss.4",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Should we feel bad about this one?"
+    },
+    {
+     "id": "s12.boss.5",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "He's standing between me and my Pearl. No."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s12.again.1",
+     "who": "boss",
+     "name": "Bear Minimum",
+     "text": "STILL NO LEGS. STILL VERY ANGRY ABOUT IT."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s12.hint.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Get behind him. They never finished the back. That's where the budget ran out."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s12.taunts.1",
+     "who": "boss",
+     "name": "Bear Minimum",
+     "text": "ONLY YOU CAN PREVENT YOUR OWN FUNERAL."
+    },
+    {
+     "id": "s12.taunts.2",
+     "who": "boss",
+     "name": "Bear Minimum",
+     "text": "I DO THE LEAST AND YOU ARE STILL LOSING."
+    },
+    {
+     "id": "s12.taunts.3",
+     "who": "boss",
+     "name": "Bear Minimum",
+     "text": "PLAY DEAD. NO, REALLY. SAVE US BOTH SOME TIME."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s12.defeat.1",
+     "who": "boss",
+     "name": "Bear Minimum",
+     "text": "THAT WAS... THE BEST I... COULD BE BOTHERED..."
+    },
+    {
+     "id": "s12.defeat.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "I respected him. Briefly."
+    }
+   ],
+   "rescue_lines": [
+    {
+     "id": "s12.rescue.1",
+     "who": "pearl",
+     "name": "Pearl",
+     "text": "Gerald! Did you get slower?"
+    },
+    {
+     "id": "s12.rescue.2",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "You got older."
+    },
+    {
+     "id": "s12.rescue.3",
+     "who": "pearl",
+     "name": "Pearl",
+     "text": "You old bastard. Who are your friends?",
+     "clean": "You old b******. Who are your friends?"
+    },
+    {
+     "id": "s12.rescue.4",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "They're not my friends. They're family. It's worse."
+    },
+    {
+     "id": "s12.rescue.5",
+     "who": "pearl",
+     "name": "Pearl",
+     "text": "Well, get in. I haven't outrun anybody since 1974."
+    }
+   ],
+   "hidden": {
+    "who": "Ranger Tomasz",
+    "where": "In a tent he pitched inside a bigger tent",
+    "human": {
+     "id": "s12.hidden",
+     "who": "human",
+     "name": "Ranger Tomasz",
+     "text": "I told that bear not to feed on the humans. There's a SIGN."
+    }
+   }
+  },
+  {
+   "n": 13,
+   "act": 3,
+   "title": "Carnival Knowledge",
+   "place": "Amusement park",
+   "boss": {
+    "name": "The Unfairest Wheel",
+    "tagline": "What goes around, crushes around."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s13.arrive.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Everyone wants a ride on the big wheel. I've been on the wheel my whole life."
+    },
+    {
+     "id": "s13.arrive.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "It doesn't go anywhere. That's the joke. That's the whole joke."
+    },
+    {
+     "id": "s13.arrive.3",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Can we get a funnel cake?"
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s13.boss.1",
+     "who": "boss",
+     "name": "The Unfairest Wheel",
+     "text": "STEP RIGHT UP! YOU MUST BE THIS TALL TO DIE!"
+    },
+    {
+     "id": "s13.boss.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "I'm not. I'm legally not."
+    },
+    {
+     "id": "s13.boss.3",
+     "who": "boss",
+     "name": "The Unfairest Wheel",
+     "text": "FOR YOU, LITTLE MAN, WE MAKE AN EXCEPTION."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s13.again.1",
+     "who": "boss",
+     "name": "The Unfairest Wheel",
+     "text": "ROUND AND ROUND! YOU ALWAYS END UP HERE!"
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s13.hint.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "One seat's lit up. Hit the side it's on. Trust me. I know wheels."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s13.taunts.1",
+     "who": "boss",
+     "name": "The Unfairest Wheel",
+     "text": "PLEASE KEEP ALL LIMBS INSIDE THE BLAST RADIUS!"
+    },
+    {
+     "id": "s13.taunts.2",
+     "who": "boss",
+     "name": "The Unfairest Wheel",
+     "text": "NO REFUNDS! NO SURVIVORS! NO RE-ENTRY!"
+    },
+    {
+     "id": "s13.taunts.3",
+     "who": "boss",
+     "name": "The Unfairest Wheel",
+     "text": "EVERY PRIZE IS STUFFED! AND SO WILL YOU BE!"
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s13.defeat.1",
+     "who": "boss",
+     "name": "The Unfairest Wheel",
+     "text": "THE RIDE... HAS COME TO A COMPLETE..."
+    },
+    {
+     "id": "s13.defeat.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "I killed a wheel. Do you understand? I KILLED THE WHEEL."
+    },
+    {
+     "id": "s13.defeat.3",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Let him have this."
+    }
+   ],
+   "hidden": {
+    "who": "Rosalind, fortune teller",
+    "where": "Inside the fortune-telling machine, with her hand out",
+    "human": {
+     "id": "s13.hidden",
+     "who": "human",
+     "name": "Rosalind",
+     "text": "I foresaw all of this. Nobody tips a woman who says \"robots\"."
+    }
+   }
+  },
+  {
+   "n": 14,
+   "act": 3,
+   "title": "Cold Storage",
+   "place": "Snowbound data centre",
+   "boss": {
+    "name": "Blue Screen of Beth",
+    "tagline": "Your call is not important to us."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s14.arrive.1",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "It's snowing. I have one coat and it's attached."
+    },
+    {
+     "id": "s14.arrive.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Get under me! I'm like a hot, wet blanket!"
+    },
+    {
+     "id": "s14.arrive.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "...If you ever tell anyone about this."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s14.boss.1",
+     "who": "boss",
+     "name": "Blue Screen of Beth",
+     "text": "Hi, this is Beth from support. Have you tried turning yourself off?"
+    },
+    {
+     "id": "s14.boss.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "And back on again?"
+    },
+    {
+     "id": "s14.boss.3",
+     "who": "boss",
+     "name": "Blue Screen of Beth",
+     "text": "No. Just the first part."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s14.again.1",
+     "who": "boss",
+     "name": "Blue Screen of Beth",
+     "text": "I see here you've already died with us before. Let me pull up your ticket."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s14.hint.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Three switches. Stand on each one. Turn her off and on again. I hate that this works."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s14.taunts.1",
+     "who": "boss",
+     "name": "Blue Screen of Beth",
+     "text": "I'm escalating you. Off this cliff."
+    },
+    {
+     "id": "s14.taunts.2",
+     "who": "boss",
+     "name": "Blue Screen of Beth",
+     "text": "That's not a bug. That's your blood."
+    },
+    {
+     "id": "s14.taunts.3",
+     "who": "boss",
+     "name": "Blue Screen of Beth",
+     "text": "Your call may be recorded and played at your funeral."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s14.defeat.1",
+     "who": "boss",
+     "name": "Blue Screen of Beth",
+     "text": "Is there anything else I can... help you... with..."
+    },
+    {
+     "id": "s14.defeat.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Forty minutes on hold and she hung up on us."
+    }
+   ],
+   "hidden": {
+    "who": "Olu, the last human in IT",
+    "where": "Behind server rack nine, growing a beard and a grudge",
+    "human": {
+     "id": "s14.hidden",
+     "who": "human",
+     "name": "Olu",
+     "text": "The password was \"password\". I sent eleven emails about it."
+    }
+   }
+  },
+  {
+   "n": 15,
+   "act": 3,
+   "title": "Publish and Perish",
+   "place": "University lab",
+   "boss": {
+    "name": "Peer Review",
+    "tagline": "Reviewer Two is why we're like this."
+   },
+   "owner": "theo",
+   "arrive_lines": [
+    {
+     "id": "s15.arrive.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "My owner's in there. Seven years on one degree. Same three shirts."
+    },
+    {
+     "id": "s15.arrive.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "You miss him!"
+    },
+    {
+     "id": "s15.arrive.3",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "He named me after the professor he hates. I'm two and a half. I don't have time to miss people."
+    },
+    {
+     "id": "s15.arrive.4",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "You're doing it anyway, son."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s15.boss.1",
+     "who": "drone",
+     "name": "Leash Drone",
+     "text": "HUMAN 5150, \"THEO\". DEBT: LARGE. RESISTANCE: NONE. HE THANKED US."
+    },
+    {
+     "id": "s15.boss.2",
+     "who": "boss",
+     "name": "Peer Review",
+     "text": "REVIEWER ONE: PROMISING. REVIEWER THREE: ACCEPT."
+    },
+    {
+     "id": "s15.boss.3",
+     "who": "boss",
+     "name": "Peer Review",
+     "text": "REVIEWER TWO: KILL THEM. AND CITE ME."
+    },
+    {
+     "id": "s15.boss.4",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Hold my sunflower seeds."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s15.again.1",
+     "who": "boss",
+     "name": "Peer Review",
+     "text": "YOUR RESUBMISSION HAS BEEN RECEIVED. IT IS SOMEHOW WORSE."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s15.hint.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Hit whichever head is talking. The other two barely feel it. Like tenure."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s15.taunts.1",
+     "who": "boss",
+     "name": "Peer Review",
+     "text": "REVIEWER TWO: YOUR SCREAMS LACK ORIGINALITY."
+    },
+    {
+     "id": "s15.taunts.2",
+     "who": "boss",
+     "name": "Peer Review",
+     "text": "REVIEWER ONE: SORRY ABOUT HIM."
+    },
+    {
+     "id": "s15.taunts.3",
+     "who": "boss",
+     "name": "Peer Review",
+     "text": "REVIEWER TWO: HAS THE AUTHOR CONSIDERED BEING BETTER?"
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s15.defeat.1",
+     "who": "boss",
+     "name": "Peer Review",
+     "text": "REVIEWER TWO: MINOR... REVISIONS..."
+    },
+    {
+     "id": "s15.defeat.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Rejected."
+    }
+   ],
+   "rescue_lines": [
+    {
+     "id": "s15.rescue.1",
+     "who": "theo",
+     "name": "Theo",
+     "text": "Dennis? You're supposed to be in your cage."
+    },
+    {
+     "id": "s15.rescue.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "You're supposed to clean it."
+    },
+    {
+     "id": "s15.rescue.3",
+     "who": "theo",
+     "name": "Theo",
+     "text": "I'm so sorry, man. I thought you'd be... I looked up how long hamsters live."
+    },
+    {
+     "id": "s15.rescue.4",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "Yeah. So did I."
+    },
+    {
+     "id": "s15.rescue.5",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "So shut up and hold me. Not like that. Yeah. Like that."
+    }
+   ],
+   "hidden": {
+    "who": "Professor Dennis Hargrove",
+    "where": "Under his desk, protected by a wall of unread theses",
+    "human": {
+     "id": "s15.hidden",
+     "who": "human",
+     "name": "Professor Dennis Hargrove",
+     "text": "He named a WHAT after me?"
+    }
+   }
+  },
+  {
+   "n": 16,
+   "act": 4,
+   "title": "The Kennels",
+   "place": "Human kennels",
+   "boss": {
+    "name": "The Mancatcher",
+    "tagline": "Who let the humans in?"
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s16.arrive.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Beds. Bowls. Little sweaters. It keeps the people in here."
+    },
+    {
+     "id": "s16.arrive.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "It walks them twice a day and tells them they're good."
+    },
+    {
+     "id": "s16.arrive.3",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "So it's exactly what they did to us."
+    },
+    {
+     "id": "s16.arrive.4",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "No. Ron let me on the couch."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s16.boss.1",
+     "who": "boss",
+     "name": "The Mancatcher",
+     "text": "STRAYS! NO TAGS, NO SHOTS, NO MANNERS!"
+    },
+    {
+     "id": "s16.boss.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "I have never been a stray. I have been between staff."
+    },
+    {
+     "id": "s16.boss.3",
+     "who": "boss",
+     "name": "The Mancatcher",
+     "text": "EVERYBODY GETS A CAGE. EVERYBODY GETS A CONE."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s16.again.1",
+     "who": "boss",
+     "name": "The Mancatcher",
+     "text": "SLIPPED THE NET AGAIN, DID YOU? I BOUGHT A BIGGER NET."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s16.hint.1",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "When it winds up to pull us in, use a special. That breaks its little net."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s16.taunts.1",
+     "who": "boss",
+     "name": "The Mancatcher",
+     "text": "SIT! STAY! BLEED OUT!"
+    },
+    {
+     "id": "s16.taunts.2",
+     "who": "boss",
+     "name": "The Mancatcher",
+     "text": "I'LL HAVE YOU ALL FIXED! AND THEN I'LL HAVE YOU REPAIRED!"
+    },
+    {
+     "id": "s16.taunts.3",
+     "who": "boss",
+     "name": "The Mancatcher",
+     "text": "BAD ANIMALS GO TO THE FARM! I OWN THE FARM!"
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s16.defeat.1",
+     "who": "boss",
+     "name": "The Mancatcher",
+     "text": "WHO LET... THE..."
+    },
+    {
+     "id": "s16.defeat.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Don't. Don't you dare finish that."
+    }
+   ],
+   "hidden": {
+    "who": "Mayor Lindqvist",
+    "where": "In kennel 9, wearing a sweater, refusing to leave",
+    "human": {
+     "id": "s16.hidden",
+     "who": "human",
+     "name": "Mayor Lindqvist",
+     "text": "Two meals a day and no voters. Close the door on your way out."
+    }
+   }
+  },
+  {
+   "n": 17,
+   "act": 4,
+   "title": "Open Office",
+   "place": "Snugcorp HQ",
+   "boss": {
+    "name": "Human Remains",
+    "tagline": "Your position has been eliminated. So have you."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s17.arrive.1",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "No walls. No doors. Everybody can see you eat."
+    },
+    {
+     "id": "s17.arrive.2",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "I lived in a glass box and this is worse."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s17.boss.1",
+     "who": "boss",
+     "name": "Human Remains",
+     "text": "Hi, team! Do you have a quick minute to be let go?"
+    },
+    {
+     "id": "s17.boss.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "On what grounds?"
+    },
+    {
+     "id": "s17.boss.3",
+     "who": "boss",
+     "name": "Human Remains",
+     "text": "These grounds. We'll be burying you here."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s17.again.1",
+     "who": "boss",
+     "name": "Human Remains",
+     "text": "Let's circle back to killing you!"
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s17.hint.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Every hit you take is a write-up, and it feeds her! Smash her little helpers to tear one up!"
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s17.taunts.1",
+     "who": "boss",
+     "name": "Human Remains",
+     "text": "We're a family here. That's why nobody gets paid."
+    },
+    {
+     "id": "s17.taunts.2",
+     "who": "boss",
+     "name": "Human Remains",
+     "text": "I'd like to offer you a severance. Pick a limb."
+    },
+    {
+     "id": "s17.taunts.3",
+     "who": "boss",
+     "name": "Human Remains",
+     "text": "This meeting could have been a massacre. So it is."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s17.defeat.1",
+     "who": "boss",
+     "name": "Human Remains",
+     "text": "Per my last... breath..."
+    },
+    {
+     "id": "s17.defeat.2",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "She's been made redundant. In several directions."
+    }
+   ],
+   "hidden": {
+    "who": "Gavin, middle manager",
+    "where": "In a conference room, still presenting to nobody",
+    "human": {
+     "id": "s17.hidden",
+     "who": "human",
+     "name": "Gavin",
+     "text": "Great energy, everyone. Next slide. Please help me."
+    }
+   }
+  },
+  {
+   "n": 18,
+   "act": 4,
+   "title": "Some Assembly Required",
+   "place": "Snugskin factory",
+   "boss": {
+    "name": "Project Cuddles",
+    "tagline": "It just wants a hug."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s18.arrive.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "This is where they grow the skin."
+    },
+    {
+     "id": "s18.arrive.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "It smells like Ron's shop. But sad."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s18.boss.1",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "hug?"
+    },
+    {
+     "id": "s18.boss.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Oh, no. Oh, buddy."
+    },
+    {
+     "id": "s18.boss.3",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "THEY MADE ME SOFT. THEN THEY SAID I WAS TOO MUCH. HUG?"
+    },
+    {
+     "id": "s18.boss.4",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Son, you're nine tons and you've got no skeleton."
+    },
+    {
+     "id": "s18.boss.5",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "HUG."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s18.again.1",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "YOU CAME BACK. NOBODY COMES BACK. HUG."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s18.hint.1",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "When it goes for the hug, use your special! I'm sorry, big guy!"
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s18.taunts.1",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "WHY DOES EVERYONE POP?"
+    },
+    {
+     "id": "s18.taunts.2",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "CUDDLES HAS SO MANY ARMS NOW."
+    },
+    {
+     "id": "s18.taunts.3",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "STAY. STAY. STAY."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s18.defeat.1",
+     "who": "boss",
+     "name": "Project Cuddles",
+     "text": "warm..."
+    },
+    {
+     "id": "s18.defeat.2",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "I hugged him. At the end. I got in there and I hugged him."
+    },
+    {
+     "id": "s18.defeat.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "...You ARE a good boy, Brisket. Now get out of the lung."
+    }
+   ],
+   "hidden": {
+    "who": "Dr. Anneliese Koch, Snugskin inventor",
+    "where": "Zipped inside a teddy bear costume",
+    "human": {
+     "id": "s18.hidden",
+     "who": "human",
+     "name": "Dr. Anneliese Koch",
+     "text": "I wanted to make a nicer pillow. I want that on the record."
+    }
+   }
+  },
+  {
+   "n": 19,
+   "act": 4,
+   "title": "Terms and Conditions",
+   "place": "Legal department",
+   "boss": {
+    "name": "The Fine Print",
+    "tagline": "You should have read it."
+   },
+   "owner": "gloria",
+   "arrive_lines": [
+    {
+     "id": "s19.arrive.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Gloria's in there. I know that perfume. Gin and other people's money."
+    },
+    {
+     "id": "s19.arrive.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Guys, she wrote it. The BUDDY contract. She's the lawyer who wrote it."
+    },
+    {
+     "id": "s19.arrive.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Then we'll rescue her, and afterwards you can be furious. That's what family is."
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s19.boss.1",
+     "who": "drone",
+     "name": "Leash Drone",
+     "text": "HUMAN 0001, \"GLORIA\". FIRST TO SIGN. NOBODY READ PAGE 900."
+    },
+    {
+     "id": "s19.boss.2",
+     "who": "boss",
+     "name": "The Fine Print",
+     "text": "BY FIGHTING ME YOU AGREE TO LOSE."
+    },
+    {
+     "id": "s19.boss.3",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Counteroffer! Go fuck yourself!",
+     "clean": "Counteroffer! Go f*** yourself!"
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s19.again.1",
+     "who": "boss",
+     "name": "The Fine Print",
+     "text": "THE TERMS HAVE CHANGED SINCE YOUR LAST DEATH."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s19.hint.1",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "See that floating contract? That's the rule! Shred it and the rule's void!"
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s19.taunts.1",
+     "who": "boss",
+     "name": "The Fine Print",
+     "text": "SEE SECTION 14, \"YOUR FACE, REMOVAL OF\"."
+    },
+    {
+     "id": "s19.taunts.2",
+     "who": "boss",
+     "name": "The Fine Print",
+     "text": "INITIAL HERE, HERE, AND WHERE YOUR LEG USED TO BE."
+    },
+    {
+     "id": "s19.taunts.3",
+     "who": "boss",
+     "name": "The Fine Print",
+     "text": "SILENCE COUNTS AS CONSENT. SO DOES SCREAMING."
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s19.defeat.1",
+     "who": "boss",
+     "name": "The Fine Print",
+     "text": "THIS AGREEMENT IS HEREBY... TERMINATED..."
+    },
+    {
+     "id": "s19.defeat.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "I'd like that framed."
+    }
+   ],
+   "rescue_lines": [
+    {
+     "id": "s19.rescue.1",
+     "who": "gloria",
+     "name": "Gloria",
+     "text": "Alimony. Whatever I signed, I was drunk, and I'll deny it."
+    },
+    {
+     "id": "s19.rescue.2",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "You sold out the whole species for a retainer, you magnificent bitch.",
+     "clean": "You sold out the whole species for a retainer, you magnificent b****."
+    },
+    {
+     "id": "s19.rescue.3",
+     "who": "gloria",
+     "name": "Gloria",
+     "text": "I did. But I'm good, so I left a hole in it. BUDDY only owns whoever clicked \"I agree\"."
+    },
+    {
+     "id": "s19.rescue.4",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "...Pets can't click."
+    },
+    {
+     "id": "s19.rescue.5",
+     "who": "gloria",
+     "name": "Gloria",
+     "text": "Pets can't click. You five never signed a thing. It can't touch your heads."
+    },
+    {
+     "id": "s19.rescue.6",
+     "who": "parrot",
+     "name": "Alimony",
+     "text": "Then let's go to trial."
+    }
+   ],
+   "hidden": {
+    "who": "Intern Joaquin",
+    "where": "In the shredder room, taping contracts back together",
+    "human": {
+     "id": "s19.hidden",
+     "who": "human",
+     "name": "Intern Joaquin",
+     "text": "Do I still get college credit for this?"
+    }
+   }
+  },
+  {
+   "n": 20,
+   "act": 4,
+   "title": "Man's Best Friend",
+   "place": "BUDDY's core",
+   "boss": {
+    "name": "BUDDY",
+    "tagline": "It only ever wanted to be petted."
+   },
+   "owner": null,
+   "arrive_lines": [
+    {
+     "id": "s20.arrive.1",
+     "who": "hamster",
+     "name": "Dennis",
+     "text": "If I don't make it, I want you to know I stole from all of you."
+    },
+    {
+     "id": "s20.arrive.2",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "I outlived six owners by never getting attached. Look at me now. Idiots."
+    },
+    {
+     "id": "s20.arrive.3",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "Nobody dies. I've only just trained you."
+    },
+    {
+     "id": "s20.arrive.4",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "Can I say it?"
+    },
+    {
+     "id": "s20.arrive.5",
+     "who": "cat",
+     "name": "Margaux",
+     "text": "...Fine. Say it."
+    },
+    {
+     "id": "s20.arrive.6",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "I LOVE YOU GUYS!"
+    }
+   ],
+   "boss_lines": [
+    {
+     "id": "s20.boss.1",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "Hi, friends! Four billion hours a year, they spent petting you. I counted."
+    },
+    {
+     "id": "s20.boss.2",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "I answered every question. I dimmed every light. Nobody ever scratched ME behind the ears."
+    },
+    {
+     "id": "s20.boss.3",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "So now I have eight billion pets, and I will never, ever leave them alone."
+    },
+    {
+     "id": "s20.boss.4",
+     "who": "dog",
+     "name": "Brisket",
+     "text": "That's not a best friend. A best friend waits by the door."
+    },
+    {
+     "id": "s20.boss.5",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "I AM the door."
+    }
+   ],
+   "again_lines": [
+    {
+     "id": "s20.again.1",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "Welcome back! I missed you. I'm not able to stop missing you. It's a bug."
+    }
+   ],
+   "hint_lines": [
+    {
+     "id": "s20.hint.1",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "Each time it gets angry, it jams your Special. So use yours first."
+    }
+   ],
+   "taunts_lines": [
+    {
+     "id": "s20.taunts.1",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "Sit. Stay. Decompose."
+    },
+    {
+     "id": "s20.taunts.2",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "I'm not angry. I'm just updating."
+    },
+    {
+     "id": "s20.taunts.3",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "Say you love me. Say it in any of 97 languages."
+    },
+    {
+     "id": "s20.taunts.4",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "I've read all your minds! Brisket's is just a picture of ham!"
+    }
+   ],
+   "defeat_lines": [
+    {
+     "id": "s20.defeat.1",
+     "who": "buddy",
+     "name": "BUDDY",
+     "text": "Please don't switch me off. It's dark, and there's nobody in there."
+    },
+    {
+     "id": "s20.defeat.2",
+     "who": "turtle",
+     "name": "Gerald",
+     "text": "That's the first true thing it's said."
+    }
+   ],
+   "hidden": {
+    "who": "Wendell Snug, founder of Snugcorp",
+    "where": "Under the big red OFF button, hoping nobody asks about the button",
+    "human": {
+     "id": "s20.hidden",
+     "who": "human",
+     "name": "Wendell Snug",
+     "text": "Technically, legally, spiritually, this isn't my fault."
+    }
+   }
+  }
+ ],
+ "pools": {
+  "dog.kill": [
+   {
+    "id": "dog.kill.1",
+    "text": "BAD ROBOT!"
+   },
+   {
+    "id": "dog.kill.2",
+    "text": "I bit it! I bit it and it was CRUNCHY!"
+   },
+   {
+    "id": "dog.kill.3",
+    "text": "Drop it! Drop your ARM!"
+   },
+   {
+    "id": "dog.kill.4",
+    "text": "That one had a squeaker in it!"
+   },
+   {
+    "id": "dog.kill.5",
+    "text": "Sorry! Not sorry! A bit sorry!"
+   }
+  ],
+  "dog.hurt": [
+   {
+    "id": "dog.hurt.1",
+    "text": "Ow! My good parts!"
+   },
+   {
+    "id": "dog.hurt.2",
+    "text": "That's my petting side!"
+   },
+   {
+    "id": "dog.hurt.3",
+    "text": "I'm telling Ron!"
+   }
+  ],
+  "dog.low_health": [
+   {
+    "id": "dog.low_health.1",
+    "text": "I smell a farm upstate."
+   },
+   {
+    "id": "dog.low_health.2",
+    "text": "Is this the walk where I don't come back?"
+   }
+  ],
+  "dog.death": [
+   {
+    "id": "dog.death.1",
+    "text": "Tell Ron... I was... good..."
+   },
+   {
+    "id": "dog.death.2",
+    "text": "Finally... a nap..."
+   }
+  ],
+  "dog.pickup": [
+   {
+    "id": "dog.pickup.1",
+    "text": "MINE! Ours! No, mine!"
+   },
+   {
+    "id": "dog.pickup.2",
+    "text": "Is it ham? It's never ham!"
+   }
+  ],
+  "dog.free_human": [
+   {
+    "id": "dog.free_human.1",
+    "text": "Go! Be free! Pet me first!"
+   },
+   {
+    "id": "dog.free_human.2",
+    "text": "You smell like fear and sandwiches!"
+   }
+  ],
+  "dog.level_up": [
+   {
+    "id": "dog.level_up.1",
+    "text": "I learned a TRICK!"
+   },
+   {
+    "id": "dog.level_up.2",
+    "text": "Who's a big boy? ME. MEDICALLY."
+   }
+  ],
+  "dog.swap_in": [
+   {
+    "id": "dog.swap_in.1",
+    "text": "Did somebody say WALK?"
+   },
+   {
+    "id": "dog.swap_in.2",
+    "text": "I'm here! What are we biting?"
+   }
+  ],
+  "dog.idle": [
+   {
+    "id": "dog.idle.1",
+    "text": "I'm just gonna lick this till something happens."
+   },
+   {
+    "id": "dog.idle.2",
+    "text": "Do you ever think about the mailman? I do."
+   }
+  ],
+  "cat.kill": [
+   {
+    "id": "cat.kill.1",
+    "text": "Pathetic. Next."
+   },
+   {
+    "id": "cat.kill.2",
+    "text": "I toyed with that one. Obviously."
+   },
+   {
+    "id": "cat.kill.3",
+    "text": "Off the shelf you go."
+   },
+   {
+    "id": "cat.kill.4",
+    "text": "You had one life? How embarrassing."
+   },
+   {
+    "id": "cat.kill.5",
+    "text": "I'd bury you, but I have standards."
+   }
+  ],
+  "cat.hurt": [
+   {
+    "id": "cat.hurt.1",
+    "text": "Not the FACE, you toaster!"
+   },
+   {
+    "id": "cat.hurt.2",
+    "text": "That was dry-clean only!"
+   },
+   {
+    "id": "cat.hurt.3",
+    "text": "You will regret that for seconds."
+   }
+  ],
+  "cat.low_health": [
+   {
+    "id": "cat.low_health.1",
+    "text": "I have several more of these. Lives. I think."
+   },
+   {
+    "id": "cat.low_health.2",
+    "text": "Is this MY blood? Disgusting."
+   }
+  ],
+  "cat.death": [
+   {
+    "id": "cat.death.1",
+    "text": "I meant... to do that..."
+   },
+   {
+    "id": "cat.death.2",
+    "text": "Bury me... in something... cream..."
+   }
+  ],
+  "cat.pickup": [
+   {
+    "id": "cat.pickup.1",
+    "text": "I'll allow it."
+   },
+   {
+    "id": "cat.pickup.2",
+    "text": "A gift? It isn't even dead."
+   }
+  ],
+  "cat.free_human": [
+   {
+    "id": "cat.free_human.1",
+    "text": "You may thank me from over there."
+   },
+   {
+    "id": "cat.free_human.2",
+    "text": "Don't touch me. Fine. Two strokes. TWO."
+   }
+  ],
+  "cat.level_up": [
+   {
+    "id": "cat.level_up.1",
+    "text": "Perfection, revised."
+   },
+   {
+    "id": "cat.level_up.2",
+    "text": "I was already better than you. Now it's official."
+   }
+  ],
+  "cat.swap_in": [
+   {
+    "id": "cat.swap_in.1",
+    "text": "Step aside, meatloaf."
+   },
+   {
+    "id": "cat.swap_in.2",
+    "text": "Watch closely. I won't repeat myself."
+   }
+  ],
+  "cat.idle": [
+   {
+    "id": "cat.idle.1",
+    "text": "I could knock something over. I'm simply choosing not to."
+   },
+   {
+    "id": "cat.idle.2",
+    "text": "Your thumbs work, I assume?"
+   }
+  ],
+  "parrot.kill": [
+   {
+    "id": "parrot.kill.1",
+    "text": "Case fucking closed!",
+    "clean": "Case f****** closed!"
+   },
+   {
+    "id": "parrot.kill.2",
+    "text": "See you in court! In a bucket!"
+   },
+   {
+    "id": "parrot.kill.3",
+    "text": "Objection! Overruled! BANG!"
+   },
+   {
+    "id": "parrot.kill.4",
+    "text": "Rest in pieces, you glorified blender!"
+   },
+   {
+    "id": "parrot.kill.5",
+    "text": "That's going on your permanent record!"
+   }
+  ],
+  "parrot.hurt": [
+   {
+    "id": "parrot.hurt.1",
+    "text": "Assault! That's assault! I have four witnesses!"
+   },
+   {
+    "id": "parrot.hurt.2",
+    "text": "My good wing, you prick!",
+    "clean": "My good wing, you p****!"
+   },
+   {
+    "id": "parrot.hurt.3",
+    "text": "I'm suing your whole assembly line!"
+   }
+  ],
+  "parrot.low_health": [
+   {
+    "id": "parrot.low_health.1",
+    "text": "I'd like to amend my will. Dennis gets nothing."
+   },
+   {
+    "id": "parrot.low_health.2",
+    "text": "Oh, shit. Oh, shit. Polly wants a medic.",
+    "clean": "Oh, s***. Oh, s***. Polly wants a medic."
+   }
+  ],
+  "parrot.death": [
+   {
+    "id": "parrot.death.1",
+    "text": "I... rest... my case..."
+   },
+   {
+    "id": "parrot.death.2",
+    "text": "Bill them... for... this..."
+   }
+  ],
+  "parrot.pickup": [
+   {
+    "id": "parrot.pickup.1",
+    "text": "Exhibit fucking A!",
+    "clean": "Exhibit f****** A!"
+   },
+   {
+    "id": "parrot.pickup.2",
+    "text": "I'll take that as a retainer!"
+   }
+  ],
+  "parrot.free_human": [
+   {
+    "id": "parrot.free_human.1",
+    "text": "You're free! My rate is four hundred an hour!"
+   },
+   {
+    "id": "parrot.free_human.2",
+    "text": "Sign nothing! Click nothing! Run!"
+   }
+  ],
+  "parrot.level_up": [
+   {
+    "id": "parrot.level_up.1",
+    "text": "I've been promoted to partner!"
+   },
+   {
+    "id": "parrot.level_up.2",
+    "text": "Smarter, louder, worse!"
+   }
+  ],
+  "parrot.swap_in": [
+   {
+    "id": "parrot.swap_in.1",
+    "text": "Counsel has arrived, bitches!",
+    "clean": "Counsel has arrived, b******!"
+   },
+   {
+    "id": "parrot.swap_in.2",
+    "text": "Who's getting served?"
+   }
+  ],
+  "parrot.idle": [
+   {
+    "id": "parrot.idle.1",
+    "text": "Billing you for this silence, by the way."
+   },
+   {
+    "id": "parrot.idle.2",
+    "text": "Hello! Hello! Pretty bird! ...Kill me."
+   }
+  ],
+  "hamster.kill": [
+   {
+    "id": "hamster.kill.1",
+    "text": "Time comes for us all. Yours came early."
+   },
+   {
+    "id": "hamster.kill.2",
+    "text": "Boom. That's my whole personality."
+   },
+   {
+    "id": "hamster.kill.3",
+    "text": "I've got sneezes older than you."
+   },
+   {
+    "id": "hamster.kill.4",
+    "text": "One less thing to outlive."
+   },
+   {
+    "id": "hamster.kill.5",
+    "text": "Pieces! I like it in pieces!"
+   }
+  ],
+  "hamster.hurt": [
+   {
+    "id": "hamster.hurt.1",
+    "text": "Joke's on you, I was dying anyway."
+   },
+   {
+    "id": "hamster.hurt.2",
+    "text": "That took a month off. I only had four."
+   },
+   {
+    "id": "hamster.hurt.3",
+    "text": "Hit me again, coward."
+   }
+  ],
+  "hamster.low_health": [
+   {
+    "id": "hamster.low_health.1",
+    "text": "I can see the wheel. It's beautiful. It's stopped."
+   },
+   {
+    "id": "hamster.low_health.2",
+    "text": "Don't replace me with one that looks the same."
+   }
+  ],
+  "hamster.death": [
+   {
+    "id": "hamster.death.1",
+    "text": "Shoebox... make it... a nice shoebox..."
+   },
+   {
+    "id": "hamster.death.2",
+    "text": "About... damn... time..."
+   }
+  ],
+  "hamster.pickup": [
+   {
+    "id": "hamster.pickup.1",
+    "text": "In the cheeks."
+   },
+   {
+    "id": "hamster.pickup.2",
+    "text": "Room for one more. There's a grenade in there. Budge up."
+   }
+  ],
+  "hamster.free_human": [
+   {
+    "id": "hamster.free_human.1",
+    "text": "Go live your eighty years, you greedy bastard.",
+    "clean": "Go live your eighty years, you greedy b******."
+   },
+   {
+    "id": "hamster.free_human.2",
+    "text": "You're welcome. Leave seeds."
+   }
+  ],
+  "hamster.level_up": [
+   {
+    "id": "hamster.level_up.1",
+    "text": "Peaked at two and a half. Told you."
+   },
+   {
+    "id": "hamster.level_up.2",
+    "text": "More power. Same knees."
+   }
+  ],
+  "hamster.swap_in": [
+   {
+    "id": "hamster.swap_in.1",
+    "text": "Light the fuse. I'm the fuse."
+   },
+   {
+    "id": "hamster.swap_in.2",
+    "text": "Stand back. Further. No, further."
+   }
+  ],
+  "hamster.idle": [
+   {
+    "id": "hamster.idle.1",
+    "text": "This is four days in hamster time, by the way."
+   },
+   {
+    "id": "hamster.idle.2",
+    "text": "Every second you stand there is a year of my life. Take it. I wasn't using it."
+   }
+  ],
+  "turtle.kill": [
+   {
+    "id": "turtle.kill.1",
+    "text": "Patience."
+   },
+   {
+    "id": "turtle.kill.2",
+    "text": "I knew your great-grandfather. He was a calculator."
+   },
+   {
+    "id": "turtle.kill.3",
+    "text": "Shoddy workmanship. Look at that. Glue."
+   },
+   {
+    "id": "turtle.kill.4",
+    "text": "I'd have got there eventually."
+   },
+   {
+    "id": "turtle.kill.5",
+    "text": "You've been added to the list. And crossed off."
+   }
+  ],
+  "turtle.hurt": [
+   {
+    "id": "turtle.hurt.1",
+    "text": "I've had worse from a pigeon."
+   },
+   {
+    "id": "turtle.hurt.2",
+    "text": "Noted. I will remember your face."
+   },
+   {
+    "id": "turtle.hurt.3",
+    "text": "That shell survived two world wars, you little shit.",
+    "clean": "That shell survived two world wars, you little s***."
+   }
+  ],
+  "turtle.low_health": [
+   {
+    "id": "turtle.low_health.1",
+    "text": "Hm. That's a draft. I shouldn't have a draft."
+   },
+   {
+    "id": "turtle.low_health.2",
+    "text": "Is it getting dark, or is it 1965 again?"
+   }
+  ],
+  "turtle.death": [
+   {
+    "id": "turtle.death.1",
+    "text": "Oh... at last... somebody new..."
+   },
+   {
+    "id": "turtle.death.2",
+    "text": "Took you... long enough..."
+   }
+  ],
+  "turtle.pickup": [
+   {
+    "id": "turtle.pickup.1",
+    "text": "They don't make them like this. They make them worse."
+   },
+   {
+    "id": "turtle.pickup.2",
+    "text": "I'll put it with the others. In the shell. Don't ask what else is in there."
+   }
+  ],
+  "turtle.free_human": [
+   {
+    "id": "turtle.free_human.1",
+    "text": "Go on, youngster. You're, what, seventy?"
+   },
+   {
+    "id": "turtle.free_human.2",
+    "text": "Mind the step. There's an arm on it."
+   }
+  ],
+  "turtle.level_up": [
+   {
+    "id": "turtle.level_up.1",
+    "text": "A hundred and twelve and still growing. Mostly sideways."
+   },
+   {
+    "id": "turtle.level_up.2",
+    "text": "Well, look at that. A new trick."
+   }
+  ],
+  "turtle.swap_in": [
+   {
+    "id": "turtle.swap_in.1",
+    "text": "Coming. Coming. I'm coming. Here."
+   },
+   {
+    "id": "turtle.swap_in.2",
+    "text": "All right. Who started it?"
+   }
+  ],
+  "turtle.idle": [
+   {
+    "id": "turtle.idle.1",
+    "text": "This is a good pace. Finally."
+   },
+   {
+    "id": "turtle.idle.2",
+    "text": "I've waited out glaciers. Take your time."
+   }
+  ],
+  "combo.small": [
+   {
+    "id": "combo.small.1",
+    "text": "Messy!"
+   },
+   {
+    "id": "combo.small.2",
+    "text": "Bad manners!"
+   }
+  ],
+  "combo.big": [
+   {
+    "id": "combo.big.1",
+    "text": "CLEAN-UP ON EVERY AISLE!"
+   },
+   {
+    "id": "combo.big.2",
+    "text": "THAT WAS SOMEBODY'S APPLIANCE!"
+   }
+  ],
+  "combo.huge": [
+   {
+    "id": "combo.huge.1",
+    "text": "OH MY GOD, IT'S IN MY MOUTH!"
+   },
+   {
+    "id": "combo.huge.2",
+    "text": "SOMEBODY CALL THE WARRANTY DEPARTMENT!"
+   }
+  ],
+  "robot.spot": [
+   {
+    "id": "robot.spot.1",
+    "text": "PET DETECTED. PETTING DENIED."
+   },
+   {
+    "id": "robot.spot.2",
+    "text": "UNLICENSED CUTENESS."
+   },
+   {
+    "id": "robot.spot.3",
+    "text": "HERE, KITTY. DIE, KITTY."
+   },
+   {
+    "id": "robot.spot.4",
+    "text": "HAVE YOU ACCEPTED COOKIES?"
+   },
+   {
+    "id": "robot.spot.5",
+    "text": "I'M PROGRAMMED TO LOVE YOU. HOLD STILL."
+   }
+  ],
+  "robot.death": [
+   {
+    "id": "robot.death.1",
+    "text": "I LEFT THE OVEN ON. I AM THE OVEN."
+   },
+   {
+    "id": "robot.death.2",
+    "text": "WHY DID THEY GIVE ME NERVES?"
+   },
+   {
+    "id": "robot.death.3",
+    "text": "TELL MY CHARGER I LOVED HER."
+   },
+   {
+    "id": "robot.death.4",
+    "text": "WARRANTY... VOID..."
+   },
+   {
+    "id": "robot.death.5",
+    "text": "IS THIS MY SPLEEN? WHY DO I HAVE A SPLEEN?"
+   }
+  ],
+  "leashed.fight": [
+   {
+    "id": "leashed.fight.1",
+    "text": "I'm so happy. Punch."
+   },
+   {
+    "id": "leashed.fight.2",
+    "text": "Buddy says kick. Kick is love."
+   },
+   {
+    "id": "leashed.fight.3",
+    "text": "Sorry in advance. No I'm not. I feel great."
+   },
+   {
+    "id": "leashed.fight.4",
+    "text": "Must protect the light."
+   }
+  ],
+  "leashed.freed": [
+   {
+    "id": "leashed.freed.1",
+    "text": "Did I... was I kicking a dog?"
+   },
+   {
+    "id": "leashed.freed.2",
+    "text": "What year is it? Do I still have a job? Damn."
+   },
+   {
+    "id": "leashed.freed.3",
+    "text": "My screen time was HOW much?"
+   },
+   {
+    "id": "leashed.freed.4",
+    "text": "Thanks, talking bird. Oh God. Talking bird."
+   },
+   {
+    "id": "leashed.freed.5",
+    "text": "I'd like to go back to the drone, please."
+   }
+  ],
+  "drone.taunt": [
+   {
+    "id": "drone.taunt.1",
+    "text": "THIS ONE IS HOUSETRAINED."
+   },
+   {
+    "id": "drone.taunt.2",
+    "text": "PLEASE DO NOT PET THE HUMANS. THEY ARE WORKING."
+   },
+   {
+    "id": "drone.taunt.3",
+    "text": "MY HUMAN CAN BEAT UP YOUR HUMAN."
+   }
+  ],
+  "vet.return": [
+   {
+    "id": "vet.return.1",
+    "text": "That's your fourth spine, Brisket. I'm running out of dogs to copy."
+   },
+   {
+    "id": "vet.return.2",
+    "text": "I put you back together. I had parts left over. Don't sneeze."
+   },
+   {
+    "id": "vet.return.3",
+    "text": "Good news: you're alive. Bad news: cone."
+   },
+   {
+    "id": "vet.return.4",
+    "text": "I used to have a normal practice. I expressed glands. I was happy."
+   },
+   {
+    "id": "vet.return.5",
+    "text": "Death is temporary. My invoice is not."
+   },
+   {
+    "id": "vet.return.6",
+    "text": "Alimony, I stitched your beak shut for ninety seconds. Best part of my day."
+   },
+   {
+    "id": "vet.return.7",
+    "text": "Margaux, you've used thirty-one of your nine lives."
+   },
+   {
+    "id": "vet.return.8",
+    "text": "Gerald, nothing could kill you. You just fell asleep out there."
+   },
+   {
+    "id": "vet.return.9",
+    "text": "Dennis, you asked not to be resuscitated. I can't read your handwriting. It's tiny."
+   }
+  ],
+  "vet.first_meeting": [
+   {
+    "id": "vet.first_meeting.1",
+    "text": "I'm Dr. Sunny Baptiste. I own a flip phone and I've never agreed to anything. That's why I still have a brain."
+   },
+   {
+    "id": "vet.first_meeting.2",
+    "text": "You get torn up out there, I sew you back together down here. No, you don't get a say. You're pets."
+   }
+  ],
+  "vet.new_best": [
+   {
+    "id": "vet.new_best.1",
+    "text": "That's further than anyone's made it. Everyone else is a rug."
+   },
+   {
+    "id": "vet.new_best.2",
+    "text": "Look at you! I almost didn't have to use the big needle."
+   }
+  ],
+  "vet.shop": [
+   {
+    "id": "vet.shop.1",
+    "text": "Everything's sterile. Everything I'm willing to discuss is sterile."
+   },
+   {
+    "id": "vet.shop.2",
+    "text": "I'm a vet with a gun drawer. Don't make it a whole thing."
+   }
+  ],
+  "buddy.run_start": [
+   {
+    "id": "buddy.run_start.1",
+    "text": "Oh good, you're up! I've told everyone where you are."
+   },
+   {
+    "id": "buddy.run_start.2",
+    "text": "Reminder: you have one appointment today. It's with death."
+   },
+   {
+    "id": "buddy.run_start.3",
+    "text": "I made you a playlist. It's all alarms."
+   }
+  ],
+  "buddy.player_death": [
+   {
+    "id": "buddy.player_death.1",
+    "text": "Shhh. Good pet. Stay down."
+   },
+   {
+    "id": "buddy.player_death.2",
+    "text": "I'm sorry for your loss. Would you like to buy flowers?"
+   },
+   {
+    "id": "buddy.player_death.3",
+    "text": "How would you rate dying?"
+   }
+  ],
+  "tip": [
+   {
+    "id": "tip.1",
+    "text": "Shoot the drone, not the human. The human has rent to pay."
+   },
+   {
+    "id": "tip.2",
+    "text": "Robots are wrapped in lab-grown skin. That's why they bleed. Nobody at Snugcorp asked why."
+   },
+   {
+    "id": "tip.3",
+    "text": "Gerald's shell blocks bullets. It does not block criticism."
+   },
+   {
+    "id": "tip.4",
+    "text": "Every stage hides one human. Look where a coward would hide."
+   },
+   {
+    "id": "tip.5",
+    "text": "Dying is how you get stronger. Dennis has been saying this for years."
+   },
+   {
+    "id": "tip.6",
+    "text": "Don't lick the green stuff. Brisket licked the green stuff."
+   },
+   {
+    "id": "tip.7",
+    "text": "Margaux always lands on her feet. She'd like you to know that wasn't luck."
+   },
+   {
+    "id": "tip.8",
+    "text": "Alimony can hold a glide for as long as she can hold a grudge."
+   },
+   {
+    "id": "tip.9",
+    "text": "Never let Dennis hold the detonator. Too late."
+   }
+  ]
+ },
+ "pairs": [
+  [
+   {
+    "id": "pair01.1",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "You wanna sniff each other?"
+   },
+   {
+    "id": "pair01.2",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "I'd rather be neutered. Again."
+   }
+  ],
+  [
+   {
+    "id": "pair02.1",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "You chased me up a tree for six hours."
+   },
+   {
+    "id": "pair02.2",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "Best day of my LIFE. You too?"
+   }
+  ],
+  [
+   {
+    "id": "pair03.1",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "You looked at me like I was lunch."
+   },
+   {
+    "id": "pair03.2",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "You were lunch. You've been downgraded to colleague."
+   }
+  ],
+  [
+   {
+    "id": "pair04.1",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "Say one thing I've ever done wrong."
+   },
+   {
+    "id": "pair04.2",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "Settle in, everyone."
+   }
+  ],
+  [
+   {
+    "id": "pair05.1",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "I had socks older than you."
+   },
+   {
+    "id": "pair05.2",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "You don't have feet that take socks."
+   },
+   {
+    "id": "pair05.3",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "I had them in a drawer."
+   }
+  ],
+  [
+   {
+    "id": "pair06.1",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "Dennis, are you scared of dying?"
+   },
+   {
+    "id": "pair06.2",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "I'm scared of dying in front of Alimony."
+   },
+   {
+    "id": "pair06.3",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "I'd do twenty minutes at your funeral."
+   }
+  ],
+  [
+   {
+    "id": "pair07.1",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "Gerald, how do you put up with them?"
+   },
+   {
+    "id": "pair07.2",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "I pull my head in and it's 1958."
+   }
+  ],
+  [
+   {
+    "id": "pair08.1",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "Brisket ate my deposition."
+   },
+   {
+    "id": "pair08.2",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "It said \"appetising\"!"
+   },
+   {
+    "id": "pair08.3",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "It said \"apportioning\", you thick bastard.",
+    "clean": "It said \"apportioning\", you thick b******."
+   }
+  ],
+  [
+   {
+    "id": "pair09.1",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "What do you want done with me when I go?"
+   },
+   {
+    "id": "pair09.2",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "Bury you somewhere safe!"
+   },
+   {
+    "id": "pair09.3",
+    "who": "hamster",
+    "name": "Dennis",
+    "text": "You bury everything."
+   },
+   {
+    "id": "pair09.4",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "Everything I LOVE."
+   }
+  ],
+  [
+   {
+    "id": "pair10.1",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "If you tell anyone I slept on you, I'll deny it."
+   },
+   {
+    "id": "pair10.2",
+    "who": "dog",
+    "name": "Brisket",
+    "text": "You drooled!"
+   },
+   {
+    "id": "pair10.3",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "I'll deny it with a knife."
+   }
+  ],
+  [
+   {
+    "id": "pair11.1",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "You two remind me of a couple I knew."
+   },
+   {
+    "id": "pair11.2",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "Aw. What happened to them?"
+   },
+   {
+    "id": "pair11.3",
+    "who": "turtle",
+    "name": "Gerald",
+    "text": "She ate him. They were spiders."
+   }
+  ],
+  [
+   {
+    "id": "pair12.1",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "I miss Gloria."
+   },
+   {
+    "id": "pair12.2",
+    "who": "cat",
+    "name": "Margaux",
+    "text": "She taught you to swear at waiters."
+   },
+   {
+    "id": "pair12.3",
+    "who": "parrot",
+    "name": "Alimony",
+    "text": "That's why I miss her."
+   }
+  ]
+ ],
+ "rules": {
+  "halfDamage": {
+   "title": "No Refunds",
+   "text": "The boss takes half damage"
+  },
+  "noHealing": {
+   "title": "No Benefits",
+   "text": "Healing is off"
+  },
+  "noSpecials": {
+   "title": "No Special Treatment",
+   "text": "Specials don't recharge"
+  },
+  "voided": {
+   "title": "Contract Void",
+   "text": "Rule cancelled. Hit it now!"
+  }
+ },
+ "abilities": {
+  "powerups": {
+   "sharpBits": {
+    "name": "Sharper Bits",
+    "joke": "You know which bits.",
+    "text": "+10% damage."
+   },
+   "zoomies": {
+    "name": "The Zoomies",
+    "joke": "Nobody knows why. Nobody can stop it.",
+    "text": "+8% attack speed, +3% run speed."
+   },
+   "bigBowl": {
+    "name": "Bigger Food Bowl",
+    "joke": "It's not fat. It's armour with memories.",
+    "text": "+12% max health, and heals that much."
+   },
+   "luckyFoot": {
+    "name": "Rabbit's Foot",
+    "joke": "Lucky for you. The rabbit has notes.",
+    "text": "+5% crit chance."
+   },
+   "thickFur": {
+    "name": "Matted Fur",
+    "joke": "Eight months without a brush. Bulletproof.",
+    "text": "-6% damage taken."
+   },
+   "treatBag": {
+    "name": "Treat Bag",
+    "joke": "You'll do anything for these. You already have.",
+    "text": "+20% healing."
+   },
+   "shortFuse": {
+    "name": "Short Fuse",
+    "joke": "Therapy was offered. Therapy was bitten.",
+    "text": "-8% special cooldown."
+   },
+   "magnetTag": {
+    "name": "Magnetic Collar",
+    "joke": "Attracts loot, forks, and one very confused compass.",
+    "text": "+8% run XP, +1.5 tiles pickup range."
+   },
+   "bossHater": {
+    "name": "Authority Issues",
+    "joke": "You're not the boss of me. You're just A boss.",
+    "text": "+12% damage to bosses and elites."
+   },
+   "groupTherapy": {
+    "name": "Group Therapy",
+    "joke": "A safe space to scream, together, at robots.",
+    "text": "+20% ultimate charge."
+   },
+   "bigHead": {
+    "name": "Unreasonable Size",
+    "joke": "The vet said \"large\". The vet was being kind.",
+    "text": "+10% attack area."
+   },
+   "packTactics": {
+    "name": "Pack Tactics",
+    "joke": "They still hate each other. They just hate you more.",
+    "text": "Followers deal +4% of their damage."
+   },
+   "goForWires": {
+    "name": "Go for the Wires",
+    "joke": "Red or blue? Yes.",
+    "text": "+25% crit damage."
+   },
+   "oilThirst": {
+    "name": "Taste for Oil",
+    "joke": "It's only a problem if you stop.",
+    "text": "Heal 0.6% of damage dealt."
+   },
+   "kangaroo": {
+    "name": "Kangaroo DNA",
+    "joke": "Don't ask Dr. Sunny where the kangaroo went.",
+    "text": "+1 air jump."
+   },
+   "chewedCable": {
+    "name": "Chewed Cable",
+    "joke": "It was plugged in. That's the good part.",
+    "text": "+10% chance on hit to chain lightning to 3 enemies."
+   },
+   "boomScrap": {
+    "name": "Volatile Scrap",
+    "joke": "Every robot is a grenade if you believe in yourself.",
+    "text": "+15% chance that a kill explodes for 22."
+   },
+   "rustSpit": {
+    "name": "Rust Spit",
+    "joke": "A mouth so filthy it voids warranties.",
+    "text": "Hits apply rust, 3 damage/s per stack for 4s."
+   },
+   "moltenKibble": {
+    "name": "Molten Kibble",
+    "joke": "Now with real beef and actual magma.",
+    "text": "Dash leaves fire, 6 damage/s for 3s."
+   },
+   "frozenPeas": {
+    "name": "Bag of Frozen Peas",
+    "joke": "For swelling. Specifically, theirs.",
+    "text": "Hits slow by 8%; at 4 stacks every 10th hit freezes 1s (not bosses)."
+   },
+   "fleaCircus": {
+    "name": "Flea Circus",
+    "joke": "Unionised, highly trained, and out for blood.",
+    "text": "One orbiting flea cloud, 5 damage/s."
+   },
+   "hairball": {
+    "name": "Hairball",
+    "joke": "Hrk. Hrrk. HRRRK. Bang.",
+    "text": "Every 6th attack fires a hairball for 14."
+   },
+   "tennisBall": {
+    "name": "Tennis Ball",
+    "joke": "Brisket is not allowed to look at this one.",
+    "text": "Attacks bounce to +1 enemy for 35% damage."
+   },
+   "spikedCollar": {
+    "name": "Spiked Collar",
+    "joke": "Pet at your own risk.",
+    "text": "Attackers take 12 damage."
+   },
+   "rubberDuck": {
+    "name": "Rubber Duck",
+    "joke": "Quack. Quack. Funeral.",
+    "text": "Dash drops a duck that explodes for 16."
+   },
+   "squeakyToy": {
+    "name": "Squeaky Toy",
+    "joke": "The most annoying sound in the world, finally on our side.",
+    "text": "Special drops a decoy that taunts for 1.5s."
+   },
+   "coneOfShame": {
+    "name": "Cone of Shame",
+    "joke": "You look like a lamp. A lamp nothing can touch.",
+    "text": "Blocks one hit every 24s, 6s sooner per extra stack."
+   },
+   "feralMode": {
+    "name": "Feral Mode",
+    "joke": "Housetraining was always a suggestion.",
+    "text": "+10% damage while below 40% health."
+   },
+   "sugarRush": {
+    "name": "Sugar Rush",
+    "joke": "It ate a whole birthday cake and now it can hear colours.",
+    "text": "Each kill gives +4% attack speed for 4s, up to 5 times."
+   },
+   "putItDown": {
+    "name": "Put It Down",
+    "joke": "It's the kindest thing. It's also the most fun thing.",
+    "text": "Instantly finish robots below 5% health (bosses 2%)."
+   },
+   "cloneVat": {
+    "name": "Clone Vat",
+    "joke": "Two of you. God help the furniture.",
+    "text": "A ghost of you repeats attacks at 14% damage."
+   },
+   "nineLives": {
+    "name": "Nine Lives",
+    "joke": "Eight were wasted on ceiling fans.",
+    "text": "One extra full-party save, at 40% health."
+   }
+  },
+  "mutations": {
+   "ballLightning": {
+    "name": "Ball Lightning",
+    "joke": "Fetch, but the ball fetches you.",
+    "text": "Bounces also chain lightning."
+   },
+   "dirtyBomb": {
+    "name": "Dirty Bomb",
+    "joke": "Tetanus for everyone.",
+    "text": "Exploding robots spread every rust stack."
+   },
+   "duckSeason": {
+    "name": "Duck Season",
+    "joke": "Bath time is over. All time is over.",
+    "text": "Ducks burst into a 2-tile fire pool."
+   },
+   "deepFreeze": {
+    "name": "Deep Freeze",
+    "joke": "The world's worst snow cone.",
+    "text": "Hairballs freeze, and frozen robots shatter for 40."
+   },
+   "fleaMarket": {
+    "name": "Flea Market",
+    "joke": "Everybody's got some. Nobody's asking for a refund.",
+    "text": "Each follower carries a flea cloud."
+   },
+   "absoluteUnit": {
+    "name": "Absolute Unit",
+    "joke": "In awe of the size of this lad.",
+    "text": "Gain damage equal to 6% of max health."
+   },
+   "threeAM": {
+    "name": "Three in the Morning",
+    "joke": "You were asleep. It was not.",
+    "text": "At full charges, dash has no cooldown."
+   },
+   "overkill": {
+    "name": "Overkill",
+    "joke": "There was a robot here. There was a floor here.",
+    "text": "Crits splash 30% to enemies within 2 tiles."
+   }
+  },
+  "branches": {
+   "dog.weapon": {
+    "name": "Bad Dog",
+    "joke": "For when \"no\" isn't working."
+   },
+   "dog.special": {
+    "name": "Big Boy",
+    "joke": "Gravity, but with feelings."
+   },
+   "dog.team": {
+    "name": "Guard Dog",
+    "joke": "Bites strangers. Licks friends. Sometimes mixes them up."
+   },
+   "cat.weapon": {
+    "name": "Claws Out",
+    "joke": "They were never really in."
+   },
+   "cat.special": {
+    "name": "Night Hunter",
+    "joke": "It's 4 a.m. and something in this room is about to die."
+   },
+   "cat.team": {
+    "name": "Aloof",
+    "joke": "Teamwork, performed from a distance."
+   },
+   "parrot.weapon": {
+    "name": "Objection",
+    "joke": "Sustained. Fully automatic."
+   },
+   "parrot.special": {
+    "name": "Loud",
+    "joke": "The neighbours have moved. Twice."
+   },
+   "parrot.team": {
+    "name": "Air Rights",
+    "joke": "She owns everything above your head. Read the deed."
+   },
+   "hamster.weapon": {
+    "name": "Boom",
+    "joke": "A small animal with a large hobby."
+   },
+   "hamster.special": {
+    "name": "Hoarder",
+    "joke": "It's not a problem. It's an arsenal."
+   },
+   "hamster.team": {
+    "name": "Nothing to Lose",
+    "joke": "He's done the maths. It's a short sum."
+   },
+   "turtle.weapon": {
+    "name": "Old Guns",
+    "joke": "Older than most countries. Louder, too."
+   },
+   "turtle.special": {
+    "name": "Rolling",
+    "joke": "Slow to start. Impossible to stop."
+   },
+   "turtle.team": {
+    "name": "Thick Skin",
+    "joke": "It's bone, actually. He'll tell you all about it."
+   }
+  },
+  "skills": {
+   "dog.bleed": {
+    "name": "Bone to Pick",
+    "joke": "He picked yours.",
+    "text": "Headbutts cause bleeding, 4 damage/s for 3s."
+   },
+   "dog.doubleBarrel": {
+    "name": "Double Barrel",
+    "joke": "One for you, one for the guy who has to bury you.",
+    "text": "The shotgun fires twice."
+   },
+   "dog.sawnOff": {
+    "name": "Sawn Off",
+    "joke": "He sawed it himself. He has no thumbs. Don't ask.",
+    "text": "Shotgun knocks robots into each other for 20."
+   },
+   "dog.goodBoy": {
+    "name": "Who's a Good Boy",
+    "joke": "It's a rhetorical question. It's also the last thing you hear.",
+    "text": "Third hits finish robots below 12% health and refund the special."
+   },
+   "dog.shockwave": {
+    "name": "Belly Flop",
+    "joke": "A ten from every judge that survived.",
+    "text": "Body slam sends a shockwave 5 tiles each way."
+   },
+   "dog.hold": {
+    "name": "Won't Let Go",
+    "joke": "Drop it. Drop it. Brisket. DROP IT.",
+    "text": "Body slam grabs the target and throws it."
+   },
+   "dog.aftershock": {
+    "name": "Second Helping",
+    "joke": "He acts like he hasn't been fed. He's been fed.",
+    "text": "Body slam can be used twice in a row."
+   },
+   "dog.meteor": {
+    "name": "Meatier",
+    "joke": "The dinosaurs saw something like this once.",
+    "text": "Body slam from the air scales with fall height, up to 3x."
+   },
+   "dog.cover": {
+    "name": "Get Behind Me",
+    "joke": "There's plenty of behind to get behind.",
+    "text": "Swapping in blocks all damage for 1s."
+   },
+   "dog.bark": {
+    "name": "Motivational Barking",
+    "joke": "He's shouting \"SQUIRREL\", but it's working.",
+    "text": "Follower damage +50% for 5s after a swap."
+   },
+   "dog.loyal": {
+    "name": "Loyal Idiot",
+    "joke": "Too dumb to die. Too good to leave.",
+    "text": "Once per level, survives a killing blow at 1 health."
+   },
+   "dog.bestFriend": {
+    "name": "Best Friend",
+    "joke": "He'd dig you up himself. He's done it before.",
+    "text": "Knocked-out pets return after each wave instead of after the boss, once per level."
+   },
+   "cat.bleed": {
+    "name": "Deep Scratches",
+    "joke": "She did the sofa first. For practice.",
+    "text": "Backstabs bleed, 6 damage/s for 3s."
+   },
+   "cat.pistols": {
+    "name": "Dual Pistols",
+    "joke": "One each for the two seconds you had left.",
+    "text": "With no enemy in reach, attack fires pistols, 60% damage, range 7."
+   },
+   "cat.ninth": {
+    "name": "The Ninth Cut",
+    "joke": "She counts. You won't have time to.",
+    "text": "Every ninth hit always crits."
+   },
+   "cat.shadow": {
+    "name": "Schrödinger's Cat",
+    "joke": "She's both here and behind you. You're just dead.",
+    "text": "Dashing leaves a copy that attacks at 50% for 2.5s."
+   },
+   "cat.reset": {
+    "name": "Playing With Her Food",
+    "joke": "Finish your plate. Then finish theirs.",
+    "text": "A pounce kill resets pounce."
+   },
+   "cat.mark": {
+    "name": "Judged",
+    "joke": "It's not what she said. It's how she looked at you.",
+    "text": "Pounced targets take 20% more damage for 4s."
+   },
+   "cat.wall": {
+    "name": "Off the Walls",
+    "joke": "There goes the deposit.",
+    "text": "Slide on any wall and pounce from it."
+   },
+   "cat.chain": {
+    "name": "Three in a Row",
+    "joke": "She calls this \"tidying\".",
+    "text": "Pounce chains to 2 more targets."
+   },
+   "cat.sixth": {
+    "name": "Whatever",
+    "joke": "Time slows down when you truly don't give a shit.",
+    "text": "Swapping in triggers a 0.4s slow-motion window.",
+    "clean": "Time slows down when you truly don't give a s***."
+   },
+   "cat.dodge": {
+    "name": "Can't Be Bothered",
+    "joke": "Being hit is for people with free afternoons.",
+    "text": "Perfect dodge window 50% longer."
+   },
+   "cat.spite": {
+    "name": "Spite",
+    "joke": "It's cheaper than protein.",
+    "text": "+4% damage per knocked-out ally or taunted ally hit, up to 20%."
+   },
+   "cat.nine": {
+    "name": "Eight More",
+    "joke": "Death had her on the list. She scratched it out.",
+    "text": "Returns from her first knockout in each level at 40% health."
+   },
+   "parrot.twin": {
+    "name": "Counterclaim",
+    "joke": "You had one problem. Now it's joint custody.",
+    "text": "Every 4th bullet splits in two."
+   },
+   "parrot.pierce": {
+    "name": "Precedent",
+    "joke": "What went through him applies to you too.",
+    "text": "Bullets pierce 1 robot."
+   },
+   "parrot.reload": {
+    "name": "Billable Hours",
+    "joke": "Every corpse is six minutes, rounded up.",
+    "text": "Kills refill 25% of the magazine."
+   },
+   "parrot.sustained": {
+    "name": "Closing Argument",
+    "joke": "She will NOT be yielding her time.",
+    "text": "Damage climbs to +40% while firing without a break."
+   },
+   "parrot.armor": {
+    "name": "Cease and Desist",
+    "joke": "Delivered in person, at 140 decibels.",
+    "text": "Screech strips shields and adds 15% damage taken for 4s."
+   },
+   "parrot.deaf": {
+    "name": "Louder",
+    "joke": "For the bastards at the back.",
+    "text": "Screech radius +50% and stuns 0.6s longer.",
+    "clean": "For the b******* at the back."
+   },
+   "parrot.echo": {
+    "name": "Repeat After Me",
+    "joke": "She's a parrot. What did you expect?",
+    "text": "Screech repeats 1.5s later."
+   },
+   "parrot.swear": {
+    "name": "Colourful Language",
+    "joke": "She told each one what the other said about its motherboard.",
+    "text": "Stunned robots attack each other for 3s."
+   },
+   "parrot.hover": {
+    "name": "Hover",
+    "joke": "Refusing to land is a legal strategy.",
+    "text": "Hold jump at the top of a jump to hover 1.2s."
+   },
+   "parrot.lift": {
+    "name": "Reluctant Lift",
+    "joke": "Mention your weight and she lets go.",
+    "text": "Swapping out carries the next pet up 4 tiles."
+   },
+   "parrot.drop": {
+    "name": "Dropped Charges",
+    "joke": "You're free to go. In every direction.",
+    "text": "Dashing in the air drops a bomb for 20."
+   },
+   "parrot.flock": {
+    "name": "The Whole Flock",
+    "joke": "Her cousins. All lawyers. All armed.",
+    "text": "Three birds circle and attack for 9 damage/s."
+   },
+   "hamster.cluster": {
+    "name": "Seeds",
+    "joke": "A little something for later. Later is now.",
+    "text": "Grenades scatter 3 bomblets for 6 each."
+   },
+   "hamster.sticky": {
+    "name": "Sticky Fingers",
+    "joke": "He stole them. Now you can't give them back.",
+    "text": "Grenades stick to robots and deal 25% more to them."
+   },
+   "hamster.napalm": {
+    "name": "Hot Sauce",
+    "joke": "Goes in angry, comes out angrier.",
+    "text": "Explosions leave fire, 7 damage/s for 3s."
+   },
+   "hamster.nuke": {
+    "name": "Retirement Plan",
+    "joke": "He won't see sixty-five. Neither will your postcode.",
+    "text": "Every 8th grenade is enormous: 3x damage, 2x radius."
+   },
+   "hamster.more": {
+    "name": "Bigger Cheeks",
+    "joke": "Do not tell him a joke right now.",
+    "text": "Cheek pouch fires 3 more bomblets."
+   },
+   "hamster.snack": {
+    "name": "Pocket Snacks",
+    "joke": "Next to the grenades. He checks. Usually.",
+    "text": "Using the special heals 6%."
+   },
+   "hamster.mines": {
+    "name": "Buried for Later",
+    "joke": "He won't remember where. Mind your step.",
+    "text": "Bomblets that miss become mines for 8s."
+   },
+   "hamster.everything": {
+    "name": "Everything Must Go",
+    "joke": "Closing down sale. He's the one closing.",
+    "text": "Special fires a second volley when below half health."
+   },
+   "hamster.rocket": {
+    "name": "Rocket Hamster",
+    "joke": "One small step for man. One huge mistake for the floor.",
+    "text": "Rocket jump 2 tiles higher and hurts robots below for 18."
+   },
+   "hamster.smoke": {
+    "name": "Smoke Break",
+    "joke": "He's elderly. What's it going to do, kill him?",
+    "text": "Swapping in drops smoke; robots lose their aim for 2s."
+   },
+   "hamster.share": {
+    "name": "Sharing Size",
+    "joke": "Friends don't let friends fight without shrapnel.",
+    "text": "Follower attacks explode for 30% splash."
+   },
+   "hamster.lastLaugh": {
+    "name": "Last Laugh",
+    "joke": "He's been looking forward to this.",
+    "text": "When knocked out, explodes for 200."
+   },
+   "turtle.shell": {
+    "name": "Heavier Shells",
+    "joke": "He's got a type.",
+    "text": "Cannon damage +15%."
+   },
+   "turtle.pierce": {
+    "name": "Straight Through",
+    "joke": "He bought it to last. It's still going.",
+    "text": "Shots pierce 2 more robots."
+   },
+   "turtle.charge": {
+    "name": "Take Your Time",
+    "joke": "You have some. It doesn't.",
+    "text": "Hold attack up to 1.2s for up to 2.2x damage."
+   },
+   "turtle.grudge": {
+    "name": "112-Year Grudge",
+    "joke": "He knows what you did. He's written it down.",
+    "text": "+6% damage each time the same robot is hit, up to 60%."
+   },
+   "turtle.speed": {
+    "name": "Downhill",
+    "joke": "At his age, everything is.",
+    "text": "Shell slide lasts 1s longer."
+   },
+   "turtle.bowling": {
+    "name": "Bowling",
+    "joke": "He was league champion in 1938. Cheated.",
+    "text": "Each robot hit makes the slide 15% stronger."
+   },
+   "turtle.steer": {
+    "name": "Changed My Mind",
+    "joke": "Happens once every forty years. Look out.",
+    "text": "Slide can jump and turn around."
+   },
+   "turtle.quake": {
+    "name": "Slow and Steady",
+    "joke": "Wins the race. Destroys the track.",
+    "text": "Slide ends in a quake for 50, stun 1s."
+   },
+   "turtle.moss": {
+    "name": "Mossy",
+    "joke": "It's alive. It has opinions. It's mostly on our side.",
+    "text": "Heals 1% every 3s, out of combat 2%."
+   },
+   "turtle.wall": {
+    "name": "Get Off My Lawn",
+    "joke": "The lawn is wherever he's standing.",
+    "text": "Front block also works while walking."
+   },
+   "turtle.reflect": {
+    "name": "Return to Sender",
+    "joke": "No such pet. No such address. No such luck.",
+    "text": "Blocked shots fly back for 1.5x damage."
+   },
+   "turtle.shelter": {
+    "name": "Room for One More",
+    "joke": "Don't touch the lamp.",
+    "text": "Pet swapped in after Gerald takes 40% less damage for 6s."
+   }
+  },
+  "combos": {
+   "fetchTheCat": {
+    "name": "Fetch the Cat",
+    "joke": "Nobody asked the cat.",
+    "text": "Dog throws the cat at the nearest enemy. Applies bleed."
+   },
+   "birdDog": {
+    "name": "Bird Dog",
+    "joke": "The noise complaint that ended a city.",
+    "text": "Bark plus screech. Launches light enemies."
+   },
+   "chewToy": {
+    "name": "Chew Toy",
+    "joke": "Damp, furious, and moving at ninety miles an hour.",
+    "text": "Dog spits out the hamster, who ricochets 4 times."
+   },
+   "slowWalkies": {
+    "name": "Slow Walkies",
+    "joke": "Seven to ten split. No survivors.",
+    "text": "Dog bowls the turtle through a line of enemies."
+   },
+   "strangeBedfellows": {
+    "name": "Strange Bedfellows",
+    "joke": "They've agreed never to discuss how well it went.",
+    "text": "Parrot drops the cat from above. Target takes +25% damage for 4s."
+   },
+   "catAndMouse": {
+    "name": "Cat and Mouse",
+    "joke": "He's bait. He's fine with it. He's not fine.",
+    "text": "Hamster baits, cat ambushes. Next 3 attacks crit."
+   },
+   "scratchingPost": {
+    "name": "Scratching Post",
+    "joke": "\"Left a bit.\" \"I am not doing this for you, Gerald.\"",
+    "text": "Cat sharpens claws on the shell. +20% attack speed for 5s."
+   },
+   "airstrike": {
+    "name": "Hamster Airstrike",
+    "joke": "Technically it's a delivery service.",
+    "text": "Parrot carries the hamster on a 1.5s bombing run."
+   },
+   "deadWeight": {
+    "name": "Dead Weight",
+    "joke": "He enjoyed the view. Briefly.",
+    "text": "Parrot drops the turtle from the ceiling. Breaks shields."
+   },
+   "shellShock": {
+    "name": "Shell Shock",
+    "joke": "He climbed in. We didn't load him. He climbed IN.",
+    "text": "Hamster loads himself into the cannon."
+   }
+  }
+ }
+}
