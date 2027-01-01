@@ -5,8 +5,8 @@ const Screen = {
   get full() { return !!(document.fullscreenElement || document.webkitFullscreenElement); },
   init() { addEventListener('resize', () => this.fit()); for (const e of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(e, () => { this.fit(); if ($('fsBtn')) UI.settings(); }); this.fit(); },
   fit() {
-    const W = innerWidth, H = innerHeight, t = this.turned = !!setting('wide') && this.phone && H > W; this.w = t ? H : W; this.h = t ? W : H; const s = document.documentElement.style, c = document.body.classList; s.setProperty('--vw', this.w / 100 + 'px'); s.setProperty('--vh', this.h / 100 + 'px');
-    c.toggle('turned', t); c.toggle('tall', this.w <= this.h); c.toggle('short', this.h <= 430); c.toggle('tiny', this.h <= 345); c.toggle('narrow', this.w <= 720); if (R.cv) { R.size(); R.size(); }
+    const was = this.turned, W = innerWidth, H = innerHeight, t = this.turned = !!setting('wide') && this.phone && H > W; this.w = t ? H : W; this.h = t ? W : H; const s = document.documentElement.style, c = document.body.classList; s.setProperty('--vw', this.w / 100 + 'px'); s.setProperty('--vh', this.h / 100 + 'px');
+    c.toggle('turned', t); c.toggle('tall', this.w <= this.h); c.toggle('short', this.h <= 430); c.toggle('tiny', this.h <= 345); c.toggle('narrow', this.w <= 720); if (was !== t) In.free?.(); if (R.cv) { R.size(); R.size(); }
   },
   // Real full screen where the browser allows it. iPhones and some apps refuse, and then turning the game sideways still fills the whole page.
   async go(on) {
